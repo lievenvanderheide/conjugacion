@@ -293,7 +293,7 @@ const cap=s=>s[0].toUpperCase()+s.slice(1);
 /* ---------- verbs ----------
  en: English template, head word first. {d} direct object, {i} indirect object, [..] only when there is an indirect object.
  ep: [past, past participle] of the head word. io1: template for indirect object alone.
- t: '' none, d = things, dp = people, io = things + indirect object. o: 'spanish|english' nouns. c: optional Spanish complement. ni: no commands. */
+ t: '' none, d = things, dp = people, io = things + indirect object. o: 'spanish|english' nouns. c: optional Spanish complement. ni: no commands. rs: the reflexive form (caerse) is also accepted. */
 const V=[
  {i:'comprar',en:'buy {d}[ for {i}]',ep:['bought','bought'],g:'reg',t:'io',o:['el pan|the bread', 'la camisa|the shirt', 'los zapatos|the shoes', 'las flores|the flowers', 'el regalo|the gift', 'la leche|the milk', 'los boletos/los billetes/las entradas|the tickets', 'las manzanas|the apples', 'el celular/el teléfono/el móvil|the phone', 'la bolsa|the bag', 'los libros|the books', 'las galletas|the cookies']},
  {i:'mandar',alt:[{i:'enviar',pr:['envío','envías','envía','enviamos','enviáis','envían'],su:['envíe','envíes','envíe','enviemos','enviéis','envíen']}],en:'send {d}[ to {i}]',ep:['sent','sent'],g:'reg',t:'io',o:['el paquete|the package', 'la foto|the photo', 'los mensajes|the messages', 'las invitaciones|the invitations', 'el correo/el email/el mail|the email', 'la carta|the letter', 'los documentos|the documents', 'las fotos|the photos', 'el enlace/el link|the link', 'la dirección|the address', 'los archivos|the files', 'las flores|the flowers']},
@@ -400,7 +400,7 @@ const V=[
  {i:'recoger',en:'pick {d} up',ep:['picked', 'picked'],g:'spell',t:'d',o:['el paquete|the package', 'el pedido|the order', 'el periódico|the newspaper', 'la ropa|the clothes', 'la basura|the trash', 'la llave|the key', 'los juguetes|the toys', 'los platos|the dishes', 'los boletos/los billetes/las entradas|the tickets', 'las cosas|the things', 'las hojas|the leaves', 'las llaves|the keys']},
  {i:'traducir',en:'translate {d}[ for {i}]',ep:['translated', 'translated'],g:'spell',t:'io',zc:1,ps:'traduj',o:['el texto|the text', 'el documento|the document', 'el correo/el email/el mail|the email', 'la carta|the letter', 'la canción|the song', 'la página|the page', 'los documentos|the documents', 'los mensajes|the messages', 'los poemas|the poems', 'las cartas|the letters', 'las instrucciones|the instructions', 'las palabras|the words']},
  {i:'oír',alt:[{i:'escuchar'}],en:'hear {d}',ep:['heard', 'heard'],g:'irr',t:'d',ni:1,fu:'oir',pr:['oigo','oyes','oye','oímos','oís','oyen'],pt:['oí','oíste','oyó','oímos','oísteis','oyeron'],o:['el ruido|the noise', 'el mensaje|the message', 'el timbre|the doorbell', 'la música|the music', 'la canción|the song', 'la noticia|the news story', 'los gritos|the shouts', 'los pájaros|the birds', 'los truenos|the thunder', 'las campanas|the bells', 'las voces|the voices', 'las noticias|the news']},
- {i:'caer',en:'fall',ep:['fell', 'fallen'],g:'irr',t:'',ni:1,pr:['caigo','caes','cae','caemos','caéis','caen'],pt:['caí','caíste','cayó','caímos','caísteis','cayeron']},
+ {i:'caer',en:'fall',ep:['fell', 'fallen'],g:'irr',t:'',ni:1,rs:1,pr:['caigo','caes','cae','caemos','caéis','caen'],pt:['caí','caíste','cayó','caímos','caísteis','cayeron']},
  {i:'construir',en:'build {d}[ for {i}]',ep:['built', 'built'],g:'irr',t:'io',pr:['construyo','construyes','construye','construimos','construís','construyen'],pt:['construí','construiste','construyó','construimos','construisteis','construyeron'],o:['el puente|the bridge', 'el garaje|the garage', 'el muro|the wall', 'la casa|the house', 'la mesa|the table', 'la cerca|the fence', 'los muebles|the furniture', 'los estantes|the shelves', 'los juguetes|the toys', 'las casas|the houses', 'las sillas|the chairs', 'las escaleras|the stairs']}
 ];
 const HAB={i:'haber',pr:['he','has','ha','hemos','habéis','han'],ps:'hub',fu:'habr',ss:'hay'};
@@ -684,6 +684,7 @@ function gen0(){
   x.ans=build(v,k,i,x.pr);
   x.bases=[x.ans];if(k=='isubj')x.bases.push(build(v,k,i,x.pr,1));
   for(const a0 of v.alt||[]){if(a0.noio&&x.ip)continue;const a=altV(a0);x.bases.push(build(a,k,i,x.pr));if(k=='isubj')x.bases.push(build(a,k,i,x.pr,1))}
+  if(v.rs&&!x.pr.length){x.bases.push(build(v,k,i,[RP[i]]));if(k=='isubj')x.bases.push(build(v,k,i,[RP[i]],1))}
   if(k=='imp'&&i==3){x.bases.push('vamos a '+attach(v.i,x.pr,0));if(x.pr.length)x.bases.push(x.pr.join(' ')+' vamos a '+v.i)}
   x.leads=LEADS[k]||[];
   x.subjOK=i==0?['yo']:i==1?['tú']:i==3?['nosotros','nosotras']:sl=='ellos'?['ellos','ellas']:[sl];
@@ -753,6 +754,7 @@ function rules(){const r=[],k=q.k,p=q.pr;
  if(k=='imp'&&q.i==3)r.push(`“Vamos a ${attach(q.v.i,q.pr,0)}” is also accepted.`);
  if(q.mode=='refl'&&q.item.alt)r.push(`${q.item.alt.map(a=>cap(build(base(a),k,q.ti,q.pr))).join(', ')} is also accepted.`);
  {const al=(q.mode!='refl'&&q.v.alt||[]).filter(a=>!(a.noio&&q.ip)).map(altV);if(al.length)r.push(`${al.map(a=>cap(build(a,k,q.i,q.pr))).join(', ')} (${al.map(a=>a.i).join(', ')}) ${al.length>1?'are':'is'} also accepted.`)}
+ if(q.mode!='refl'&&q.v.rs&&!p.length)r.push(`${cap(build(q.v,k,q.i,[RP[q.i]]))} (${q.v.i}se) is also accepted, and for a person falling down or over it's usually the more natural choice.`);
  if(k=='isubj')r.push(`The -se form (${build(q.v,k,q.i,q.pr,1)}) is also accepted.`);
  return r}
 
