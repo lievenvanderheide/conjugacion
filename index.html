@@ -480,6 +480,8 @@ function english(q){const S=q.se,P=(f,t)=>phrase(q,f,t),amb=phrase(q,'pres')==ph
  case'psubj':return `I’m glad that ${S} ${have} ${P('pp')}.`;
  case'imp':return i==3?`Let’s ${P('base')}!`:`${cap(P('base'))}! (${IMPS[i]})`;
  case'neg':return i==3?`Let’s not ${P('base')}!`:`Don’t ${P('base')}! (${IMPS[i]})`}}
+/* without usted, "you" can only be tú (plural is "you all"), so the tag goes; commands have no subject and keep theirs */
+const prompt=q=>S.usted||q.k=='imp'||q.k=='neg'?english(q):english(q).replace(/ \(tú\)/g,'');
 
 /* ---------- prompt data ---------- */
 const T=[
@@ -627,7 +629,7 @@ function genR(kind,k,isImp){
  x.subjOK=kind=='accid'?[]:i==0?['yo']:i==1?['tú']:i==3?['nosotros','nosotras']:sl=='ellos'?['ellos','ellas']:[sl];
  const core=[x.ans,x.nouns[0],x.comps[0]].filter(Boolean).join(' ');
  x.full=isImp?'¡'+cap(core)+'!':cap([x.leads[0],core].filter(Boolean).join(' '))+'.';
- x.en=english(x);
+ x.en=prompt(x);
  return x}
 
 /* ---------- adaptive practice ---------- */
@@ -690,7 +692,7 @@ function gen0(){
   x.subjOK=i==0?['yo']:i==1?['tú']:i==3?['nosotros','nosotras']:sl=='ellos'?['ellos','ellas']:[sl];
   const core=[x.ans,x.nouns[0],x.comps[0]].filter(Boolean).join(' ');
   x.full=isImp?'¡'+cap(core)+'!':cap([x.leads[0],core].filter(Boolean).join(' '))+'.';
-  x.en=english(x);
+  x.en=prompt(x);
   return x}
  return null}
 
