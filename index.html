@@ -291,9 +291,9 @@ const altV=a=>Object.assign({g:'reg'},V.find(x=>x.i==a.i)||{},a);
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 
 /* ---------- verbs ----------
- en: English template, head word first. {d} direct object, {i} indirect object, [..] only when there is an indirect object.
+ en: English template, head word first. {d} direct object, {i} indirect object, [..] only when there is an indirect object, <..> only when there is none.
  ep: [past, past participle] of the head word. io1: template for indirect object alone.
- t: '' none, d = things, dp = people, io = things + indirect object. o: 'spanish|english' nouns. c: optional Spanish complement. ni: no commands. rs: the reflexive form (caerse) is also accepted. */
+ t: '' none, d = things, dp = people, io = things + indirect object. o: 'spanish|english' nouns. c: optional Spanish complement. oc: Spanish words for the <..> part, accepted but not required. ni: no commands. rs: the reflexive form (caerse) is also accepted. */
 const V=[
  {i:'comprar',en:'buy {d}[ for {i}]',ep:['bought','bought'],g:'reg',t:'io',o:['el pan|the bread', 'la camisa|the shirt', 'los zapatos|the shoes', 'las flores|the flowers', 'el regalo|the gift', 'la leche|the milk', 'los boletos/los billetes/las entradas|the tickets', 'las manzanas|the apples', 'el celular/el teléfono/el móvil|the phone', 'la bolsa|the bag', 'los libros|the books', 'las galletas|the cookies']},
  {i:'mandar',alt:[{i:'enviar',pr:['envío','envías','envía','enviamos','enviáis','envían'],su:['envíe','envíes','envíe','enviemos','enviéis','envíen']}],en:'send {d}[ to {i}]',ep:['sent','sent'],g:'reg',t:'io',o:['el paquete|the package', 'la foto|the photo', 'los mensajes|the messages', 'las invitaciones|the invitations', 'el correo/el email/el mail|the email', 'la carta|the letter', 'los documentos|the documents', 'las fotos|the photos', 'el enlace/el link|the link', 'la dirección|the address', 'los archivos|the files', 'las flores|the flowers']},
@@ -357,7 +357,7 @@ const V=[
  {i:'limpiar',en:'clean {d}',ep:['cleaned', 'cleaned'],g:'reg',t:'d',o:['el baño|the bathroom', 'el cuarto/la habitación|the room', 'el piso|the floor', 'la cocina|the kitchen', 'la mesa|the table', 'la casa|the house', 'los zapatos|the shoes', 'los muebles|the furniture', 'los lentes/los anteojos/las gafas|the glasses', 'las ventanas|the windows', 'las paredes|the walls', 'las sillas|the chairs']},
  {i:'cocinar',en:'cook {d}[ for {i}]',ep:['cooked', 'cooked'],g:'reg',t:'io',o:['el arroz|the rice', 'el pollo|the chicken', 'el pescado|the fish', 'la cena|the dinner', 'la sopa|the soup', 'la carne|the meat', 'los frijoles|the beans', 'los huevos|the eggs', 'los tamales|the tamales', 'las papas/las patatas|the potatoes', 'las verduras|the vegetables', 'las arepas|the arepas']},
  {i:'usar',alt:[{i:'utilizar'}],en:'use {d}',ep:['used', 'used'],g:'reg',t:'d',o:['el celular/el teléfono/el móvil|the phone', 'el diccionario|the dictionary', 'el carro/el coche/el auto|the car', 'la computadora/el ordenador|the computer', 'la cocina|the kitchen', 'la bici/la bicicleta|the bike', 'los lentes/los anteojos/las gafas|the glasses', 'los audífonos/los auriculares|the headphones', 'los platos|the plates', 'las tijeras|the scissors', 'las toallas|the towels', 'las llaves|the keys']},
- {i:'llevar',en:'take {d}[ to {i}]',ep:['took', 'taken'],g:'reg',t:'io',o:['el regalo|the gift', 'el paquete|the package', 'el pastel/la torta|the cake', 'la comida|the food', 'la carta|the letter', 'la mochila|the backpack', 'los libros|the books', 'los documentos|the documents', 'los platos|the dishes', 'las flores|the flowers', 'las sillas|the chairs', 'las bebidas|the drinks']},
+ {i:'llevar',en:'take {d}[ to {i}]< there>',oc:['allí','allá','ahí'],ep:['took', 'taken'],g:'reg',t:'io',o:['el regalo|the gift', 'el paquete|the package', 'el pastel/la torta|the cake', 'la comida|the food', 'la carta|the letter', 'la mochila|the backpack', 'los libros|the books', 'los documentos|the documents', 'los platos|the dishes', 'las flores|the flowers', 'las sillas|the chairs', 'las bebidas|the drinks']},
  {i:'cantar',en:'sing {d}[ to {i}]',ep:['sang', 'sung'],g:'reg',t:'io',o:['el himno|the anthem', 'el bolero|the bolero', 'el coro|the chorus', 'la canción|the song', 'la cumbia|the cumbia', 'la ranchera|the ranchera', 'los villancicos|the carols', 'los boleros|the boleros', 'los corridos|the corridos', 'las canciones|the songs', 'las mañanitas|the birthday song', 'las rancheras|the rancheras']},
  {i:'visitar',en:'visit {d}',ep:['visited', 'visited'],g:'reg',t:'dp'},
  {i:'escuchar',en:'listen to {d}',ep:['listened', 'listened'],g:'reg',t:'d',o:['el disco|the album', 'el podcast|the podcast', 'el programa|the show', 'la música|the music', 'la radio|the radio', 'la canción|the song', 'los mensajes|the messages', 'los audios|the voice messages', 'los discos|the records', 'las noticias|the news', 'las canciones|the songs', 'las instrucciones|the instructions']},
@@ -465,7 +465,7 @@ function vform(v,h,f,isI,is3){
  if(h=='be')return {base:'be',pres:isI?'am':is3?'is':'are',past:isI||is3?'was':'were',were:'were',pp:'been'}[f];
  return {base:h,pres:is3?third(h):h,past:v.ep[0],were:v.ep[0],pp:v.ep[1]}[f]}
 function phrase(q,f,tag){const v=q.v;let t=q.mode=='io'?v.io1:v.en;
- t=t.replace(/\[([^\]]*)\]/g,(m,x)=>q.ie?x:'').replace('{d}',q.de||'').replace('{i}',q.ie||'').replace(/\{p\}/g,q.poss||'').replace(/\{o\}/g,q.obj||'').replace(/\s+/g,' ').trim();
+ t=t.replace(/\[([^\]]*)\]/g,(m,x)=>q.ie?x:'').replace(/<([^>]*)>/g,(m,x)=>q.ie?'':x).replace('{d}',q.de||'').replace('{i}',q.ie||'').replace(/\{p\}/g,q.poss||'').replace(/\{o\}/g,q.obj||'').replace(/\s+/g,' ').trim();
  const sp=t.indexOf(' '),h=sp<0?t:t.slice(0,sp),rest=sp<0?'':t.slice(sp);
  return vform(v,h,f,q.i==0,q.is3)+(tag?` (${tag})`:'')+rest}
 function english(q){const S=q.se,P=(f,t)=>phrase(q,f,t),amb=phrase(q,'pres')==phrase(q,'past'),have=q.is3?'has':'have',i=q.i;
@@ -677,7 +677,7 @@ function gen0(){
    if(v.t=='dp'){x.dp=pick(Object.keys(DOP).filter(ok));x.de=DOP[x.dp]}
    else{const es=pick(v.o).split('|')[0].split('/')[0];x.dp=ART[es.split(' ')[0]];x.de=`${/s$/.test(x.dp)?'them':'it'} (${es})`}}
   if(mode=='io'||mode=='both'){x.ip=pick(Object.keys(IOE).filter(ok));const o=pick(IOE[x.ip].filter(o=>!o[1].includes('a '+sl)&&!(you&&/^you/.test(o[0]))&&(S.usted||o[0]!='you (usted)')));if(!o)continue;x.ie=o[0];x.il=o[1]}
-  x.comps=v.c?[].concat(v.c):[];
+  x.comps=v.c?[].concat(v.c):v.oc&&!x.ip?['',...v.oc]:[];
   if(x.ip)x.pr.push((x.ip=='le'||x.ip=='les')&&['lo','la','los','las'].includes(x.dp)?'se':x.ip);
   if(x.dp)x.pr.push(x.dp);
   const key=v.i+k+i+mode;if(key==lastKey)continue;lastKey=key;
@@ -755,6 +755,7 @@ function rules(){const r=[],k=q.k,p=q.pr;
  if(q.mode=='refl'&&q.item.alt)r.push(`${q.item.alt.map(a=>cap(build(base(a),k,q.ti,q.pr))).join(', ')} is also accepted.`);
  {const al=(q.mode!='refl'&&q.v.alt||[]).filter(a=>!(a.noio&&q.ip)).map(altV);if(al.length)r.push(`${al.map(a=>cap(build(a,k,q.i,q.pr))).join(', ')} (${al.map(a=>a.i).join(', ')}) ${al.length>1?'are':'is'} also accepted.`)}
  if(q.mode!='refl'&&q.v.rs&&!p.length)r.push(`${cap(build(q.v,k,q.i,[RP[q.i]]))} (${q.v.i}se) is also accepted, and for a person falling down or over it's usually the more natural choice.`);
+ if(q.mode!='refl'&&q.v.i=='llevar')r.push(`Llevar is to take something somewhere. Tomar is to take hold of, accept or drink something.${q.ip?'':` “There” (${q.v.oc.join(', ')}) is optional here.`}`);
  if(k=='isubj')r.push(`The -se form (${build(q.v,k,q.i,q.pr,1)}) is also accepted.`);
  return r}
 
