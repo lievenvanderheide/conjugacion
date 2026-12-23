@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spanish conjugation practice</title>
+<meta name="claude:search" content="A Latin American Spanish conjugation drill: you see a short English sentence such as I used to work or Buy them for her and type the Spanish verb phrase, like trabajaba or cómpraselas. It mixes tenses, moods, regular and irregular verbs, and direct and indirect object pronouns, with instant feedback, rule notes and the full conjugation table. Cobalt-blue flashcard style with accent keys, presets, streaks and per-tense accuracy bars.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Anton&family=Alfa+Slab+One&family=Archivo:wdth,wght@62..125,500..900&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#1a2238);--ink:light-dark(#1b2350,#eef1fb);--mute:light-dark(#5d6488,#aab2d0);--line:light-dark(#e2e1dc,#323d5e);--panel:light-dark(#f4f3ef,#232c47);--blue:#2f6b4f;--rosa:#8f1d28;--deep:#6b1420;--sun:#e0a526;--red:#e5402f;--ok:#1f9d5c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wall" id="wall" aria-hidden="true"></div>
+
+<style>
+.hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='56'%3E%3Crect width='48' height='4' fill='%23e0a526'/%3E%3Crect y='4' width='48' height='3' fill='%231d1512'/%3E%3Crect y='7' width='48' height='4' fill='%232f7a55'/%3E%3Crect y='11' width='48' height='3' fill='%23f4ead7'/%3E%3Crect y='14' width='48' height='28' fill='%23c2272d'/%3E%3Cpath d='M24 17 35 28 24 39 13 28Z' fill='%23f4ead7'/%3E%3Cpath d='M24 22 30 28 24 34 18 28Z' fill='%23e0a526'/%3E%3Cpath d='M24 26 26 28 24 30 22 28Z' fill='%231d1512'/%3E%3Cpath d='M0 19 9 28 0 37ZM48 19 39 28 48 37Z' fill='%231d1512'/%3E%3Cpath d='M0 23 5 28 0 33ZM48 23 43 28 48 33Z' fill='%232f7a55'/%3E%3Crect y='42' width='48' height='3' fill='%23f4ead7'/%3E%3Crect y='45' width='48' height='4' fill='%232f7a55'/%3E%3Crect y='49' width='48' height='3' fill='%231d1512'/%3E%3Crect y='52' width='48' height='4' fill='%23e0a526'/%3E%3C/svg%3E") repeat-x 0 0/48px 56px,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='56'%3E%3Crect width='48' height='4' fill='%23e0a526'/%3E%3Crect y='4' width='48' height='3' fill='%231d1512'/%3E%3Crect y='7' width='48' height='4' fill='%232f7a55'/%3E%3Crect y='11' width='48' height='3' fill='%23f4ead7'/%3E%3Crect y='14' width='48' height='28' fill='%23c2272d'/%3E%3Cpath d='M24 17 35 28 24 39 13 28Z' fill='%23f4ead7'/%3E%3Cpath d='M24 22 30 28 24 34 18 28Z' fill='%23e0a526'/%3E%3Cpath d='M24 26 26 28 24 30 22 28Z' fill='%231d1512'/%3E%3Cpath d='M0 19 9 28 0 37ZM48 19 39 28 48 37Z' fill='%231d1512'/%3E%3Cpath d='M0 23 5 28 0 33ZM48 23 43 28 48 33Z' fill='%232f7a55'/%3E%3Crect y='42' width='48' height='3' fill='%23f4ead7'/%3E%3Crect y='45' width='48' height='4' fill='%232f7a55'/%3E%3Crect y='49' width='48' height='3' fill='%231d1512'/%3E%3Crect y='52' width='48' height='4' fill='%23e0a526'/%3E%3C/svg%3E") repeat-x 0 100%/24px 28px,linear-gradient(var(--rosa) calc(100% - 240px),var(--deep) calc(100% - 240px))}
+.top{color:#fff}
+[hidden]{display:none!important}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;padding-top:84px;padding-bottom:26px}
+.top h1{font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.01em}
+.top p{margin:8px 0 0;color:#f6e3d6;max-width:50ch}
+.stats{display:flex;gap:10px}
+.stat{background:rgba(255,255,255,.12);border-radius:14px;padding:10px 14px;min-width:86px}
+.stat b{display:block;font-size:26px;font-weight:800;line-height:1.05}
+.stat span{font-size:13px;color:#f1d6c6}
+</style>
+<div class="hero">
+<header class="top">
+  <div class="wrap">
+        <h1 class="banner"><img src="conjugacion-banner.webp" alt="Conjugación" width="1198" height="498" fetchpriority="high"></h1>
+  </div>
+</header>
+
+
+<style>
+.drill{padding:4px 0 72px}
+.card{background:var(--bg);border-radius:24px;padding:clamp(18px,4vw,40px);box-shadow:0 24px 60px rgba(50,5,10,.4);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,44px)}
+@media(max-width:820px){.card{grid-template-columns:minmax(0,1fr)}}
+.lbl{display:inline-block;font-size:13px;font-weight:600;background:var(--sun);color:#2a2000;border-radius:999px;padding:4px 12px;margin:0 0 14px}
+.en{font-size:clamp(28px,4.6vw,46px);font-weight:800;line-height:1.14;margin:0 0 10px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.en .h{font-weight:500;color:var(--mute);font-size:.55em;white-space:nowrap;letter-spacing:0}
+.ask{font-size:15px;color:var(--mute);margin:0 0 20px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.inp{display:flex;gap:10px}
+#ans{flex:1 1 auto;width:100%;font:500 21px Rubik,system-ui,sans-serif;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);transition:border-color .15s}
+#ans:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 4px light-dark(#dcebe2,#15301f)}
+#ans.good{border-color:var(--ok)}#ans.bad{border-color:var(--red)}
+.btn{flex:none;min-height:54px;padding:0 24px;border-radius:14px;border:0;background:var(--blue);color:#fff;font-weight:700;font-size:17px;transition:transform .1s,filter .15s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(1px)}
+.btn.alt{background:var(--panel);color:var(--ink);min-height:46px;font-size:15px;font-weight:600}
+.keys{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px;max-width:400px}
+.keys button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:18px}
+.keys button:hover{border-color:var(--blue)}
+.fb{margin-top:18px}
+.fb.ok,.fb.no,.fb.near{padding:16px 18px;border-radius:16px;border-left:6px solid}
+.fb.ok{background:light-dark(#e7f6ee,#0f2d20);border-color:var(--ok)}
+.fb.no{background:light-dark(#fdeceb,#3a1613);border-color:var(--red)}
+.fb.near{background:light-dark(#fff3d4,#382c0f);border-color:#e0a100}
+.verdict{font-size:18px;font-weight:700}
+.verdict.ok{color:var(--ok)}.verdict.no{color:var(--red)}.verdict.near{color:light-dark(#9a6500,#ffc93c)}
+.right{font-size:clamp(22px,3vw,28px);font-weight:800;margin:4px 0 2px;overflow-wrap:anywhere}
+.mine{font-size:15px;color:var(--mute)}.mine s{color:var(--red)}
+.what{font-size:15px;margin-top:8px}
+.what b{background:var(--sun);color:#2a2000;border-radius:6px;padding:1px 7px;font-weight:600}
+.rules{margin:10px 0 0;padding-left:18px;color:var(--ink);opacity:.8;font-size:15px}
+#acts{margin-top:14px}
+.side{background:var(--panel);border-radius:18px;padding:20px;align-self:start}
+.side h2{font-size:15px;font-weight:700;margin-bottom:12px}
+.side table{width:100%;border-collapse:collapse;font-size:16px}
+.side td{padding:9px 10px;border-bottom:1px solid var(--line)}
+.side tr:last-child td{border-bottom:0}
+.side td:first-child{color:var(--mute);width:42%}
+.side tr.hi td{background:light-dark(#fff1c2,#3d3214);font-weight:700}
+.side tr.hi td:first-child{border-radius:10px 0 0 10px;color:var(--ink)}.side tr.hi td:last-child{border-radius:0 10px 10px 0}
+.side .empty{color:var(--mute);font-size:15px;line-height:1.5}
+.side .empty b{display:block;font-size:40px;line-height:1;margin-bottom:8px;color:var(--rosa)}
+.hint{font-size:13px;color:var(--mute);margin:16px 0 0}
+</style>
+<section class="drill"><div class="wrap">
+  <div class="card">
+    <div>
+      <p class="lbl" id="lblQ">Say it in Spanish</p>
+      <p class="en" id="en"></p>
+      <p class="ask" id="askLine"></p>
+      <form class="inp" id="form" autocomplete="off">
+        <input id="ans" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Your answer" placeholder="Tu respuesta">
+        <button class="btn" id="go" type="submit">Check</button>
+      </form>
+      <div class="keys" id="keys"></div>
+      <div class="fb" id="fb" aria-live="polite"></div>
+      <div class="row" id="acts">
+        <button class="btn alt" id="reveal" type="button">Show answer</button>
+        <button class="btn alt" id="next" type="button">Skip</button>
+      </div>
+      <p class="hint">Enter checks, Enter again goes on. Write the whole sentence; the subject pronoun and the subjunctive opening are optional. Type accents with the buttons or an apostrophe: trabaj'e → trabajé, and n~ → ñ. </p>
+    </div>
+    <div class="rcol">
+      <div class="stats">
+      <div class="stat"><b id="sStreak">0</b><span>Streak</span></div>
+      <div class="stat"><b id="sBest">0</b><span>Best</span></div>
+      <div class="stat"><b id="sAcc">–</b><span>Accuracy</span></div>
+    </div>
+    <aside class="side">
+      <h2 id="tblTitle">Conjugation table</h2>
+      <div id="tbl"><div class="empty"><b>¿?</b>The verb, the tense and its full table appear here once you answer.</div></div>
+    </aside>
+    </div>
+  </div>
+</div></section>
+</div>
+
+<style>
+.mix{padding:40px 0;border-bottom:1px solid var(--line)}
+.mix h2,.prog h2{font-size:clamp(26px,3.4vw,34px);font-weight:800;margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.presets button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:none;color:var(--ink);font-weight:600}
+.presets button:hover{background:var(--blue);color:#fff}
+:root[data-theme=dark] .presets button,:root:not([data-theme=light]) .presets button{border-color:light-dark(var(--blue),#5fb88b)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.grp{border:1px solid var(--line);border-radius:18px;padding:16px 16px 18px}
+.grp h3{font-size:15px;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;min-height:44px;padding:7px 14px 7px 34px;border-radius:12px;border:2px solid transparent;background:var(--panel);color:var(--mute);text-align:left;font-size:15px;line-height:1.25;transition:background .15s,border-color .15s}
+.chip::before{content:'';position:absolute;left:11px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:5px;border:2px solid currentColor;opacity:.6}
+.chip small{display:block;color:var(--mute);font-size:13px}
+.chip:hover{border-color:var(--line)}
+.chip[aria-pressed=true]{background:light-dark(#e5f0e9,#132a1e);border-color:var(--blue);color:var(--ink)}
+.chip[aria-pressed=true]::before{background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 7.5 6 10l5-6' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/100%;border-color:var(--blue);opacity:1}
+</style>
+<section class="mix"><div class="wrap"><div class="panel">
+  <h2>Your practice mix</h2>
+  <p class="sub">Questions are drawn at random from everything switched on. Changes apply from the next question.</p>
+  <div class="presets" id="presets"></div>
+  <div class="grid" id="settings"></div>
+</div></div></section>
+
+<style>
+.prog{padding:40px 0 64px}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
+@media(max-width:820px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;padding:6px 0;font-size:15px}
+.track{height:14px;border-radius:7px;background:var(--panel);overflow:hidden}
+.fill{height:100%;border-radius:7px}
+.bar .n{color:var(--mute);font-size:13px;text-align:right}
+.miss{list-style:none;margin:0;padding:0}
+.miss li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.miss b{display:block;font-size:17px}
+.miss s{color:var(--red)}
+.miss span{color:var(--mute)}
+.none{color:var(--mute)}
+.reset{margin-top:18px;background:none;border:0;color:var(--mute);text-decoration:underline;min-height:44px;padding:0}
+</style>
+<section class="prog"><div class="wrap"><div class="panel">
+  <div class="pgrid">
+    <div><h2>Accuracy by tense</h2><p class="sub">Saved in this browser.</p><div id="bars"></div>
+      <h2 class="h2b">Trouble spots</h2><p class="sub">What you've struggled with lately: 100% means you've missed it every recent time.</p><div id="weak"></div></div>
+    <div><h2>To review</h2><p class="sub">Your most recent misses.</p><ul class="miss" id="miss"></ul>
+      <button class="reset" id="reset" type="button">Reset progress</button></div>
+  </div>
+</div></div></section>
+
+
+
+<style>
+/* ---- chicha lettering skin ---- */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#26262a;--ink:#f3f1ec;--mute:#a9a7a2;--line:#3a3a40;--panel:#303036;
+ --pk:#ff2e93;--yl:#ffe600;--gr:#39ff3a;--or:#ff7a1a;--cy:#bfe9ff;--blue:#39d353;--rosa:#ff2e93;--sun:#ffe600;--red:#ff4f6d;--ok:#39d353}
+body{background:var(--bg)}
+.hero{background:none}
+.top{position:relative;overflow:hidden;color:var(--ink);background:radial-gradient(ellipse 70% 80% at 50% 45%,#2e2e33,#1f1f23 80%)}
+.wall{position:absolute;inset:-20px;pointer-events:none}
+.pst{position:absolute;width:var(--w);aspect-ratio:3/4;background:#2c2c31;border:3px solid #38383e;transform:rotate(var(--r));display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pst span{color:#45454c;text-align:center;line-height:.95;padding:8px}
+.pst.anton span{font:400 44px Anton,sans-serif;text-transform:uppercase}
+.pst.slab span{font:400 34px 'Alfa Slab One',serif}
+.pst.lob span{font:400 46px Lobster,cursive}
+.pst::after{content:'';position:absolute;inset:8px;border:2px solid #36363c}
+.top::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 55% 60% at 50% 48%,rgba(30,30,34,.55),transparent 75%);pointer-events:none}
+.top .wrap{position:relative;z-index:1;display:block!important;text-align:center;padding-top:clamp(28px,5vw,48px);padding-bottom:clamp(30px,5vw,52px)}
+.top .wrap .kick{display:flex;justify-content:center;width:100%;max-width:none;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px;background:none;padding:0;font:400 15px Anton,sans-serif;text-transform:uppercase;color:#e8e6e1;line-height:1.4}
+.top .kick span{background:linear-gradient(90deg,#d91023 0 33%,#fff 33% 66%,#d91023 66%);color:#111;padding:2px 8px;transform:rotate(-3deg);display:inline-block}
+.logo-wrap{position:relative;display:inline-block;padding:14px 40px 34px}
+.top h1.logo{position:relative;isolation:isolate;margin:0;padding:0;color:#111;font:400 clamp(58px,13vw,150px)/1.15 Lobster,cursive;letter-spacing:0;transform:rotate(-4deg);white-space:nowrap}
+.logo::before,.logo::after{content:attr(data-t);position:absolute;inset:0;z-index:-2}
+.logo::before{color:var(--cy);-webkit-text-stroke:.3em var(--cy);filter:drop-shadow(0 8px 0 rgba(0,0,0,.35))}
+.logo::after{color:#fff;-webkit-text-stroke:.2em #fff;z-index:-1}
+.logo span{position:relative;display:block;z-index:1;color:#111;-webkit-text-stroke:.09em #111}
+.logo span::after{content:attr(data-t);position:absolute;inset:0;-webkit-text-stroke:0;background:linear-gradient(172deg,#ffe600 18%,#9dff2a 40%,#39ff3a 48%,#ff7a1a 56%,#ff2e93 86%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.star{position:absolute;z-index:2;width:clamp(34px,6vw,64px);height:auto;filter:drop-shadow(0 0 0 #fff)}
+.star path{stroke:#fff;stroke-width:9}
+.s1{left:-6px;top:4%;transform:rotate(-14deg)}.s2{right:0;bottom:8%;transform:rotate(12deg)}
+.top .intro{display:block;margin:6px auto 0;color:#cfcdc8;max-width:46ch;font-size:17px;background:none;padding:0;line-height:1.5}
+.stats{display:inline-flex;gap:0;margin-top:20px;border:2px solid #45454c;border-radius:14px;overflow:hidden;background:#2a2a2f}
+.stat{padding:10px 20px;border-left:2px solid #45454c;text-align:center;background:none;min-width:0;border-radius:0}.stat:first-child{border-left:0}
+.stat b{display:block;font:400 30px/1.1 Lobster,cursive;background:linear-gradient(#ffe600,#39ff3a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat:nth-child(2) b{background-image:linear-gradient(#ff7a1a,#ff2e93)}.stat:nth-child(3) b{background-image:linear-gradient(#bfe9ff,#39ff3a)}
+.stat span{font-size:13px;color:var(--mute)}
+.drill{padding:8px 0 56px;background:none}
+.card{background:#2d2d32;border:2px solid #3e3e45;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.lbl{display:inline-block;font:400 22px Lobster,cursive;color:var(--pk);background:none;padding:0;border-radius:0;transform:rotate(-3deg);margin-bottom:8px;text-shadow:2px 2px 0 #111}
+.en{color:#fff;font-family:Archivo,Rubik,sans-serif;font-weight:800;font-stretch:88%}
+.en .h{color:#a9a7a2}
+#ans{background:#1f1f23;color:#fff;border:2px solid #4a4a52;border-radius:12px}
+#ans:focus{border-color:var(--yl);box-shadow:0 0 0 4px rgba(255,230,0,.18)}
+#ans.good{border-color:var(--gr)}#ans.bad{border-color:var(--pk)}
+.btn{background:linear-gradient(180deg,#ffe600,#39ff3a);color:#111;border:3px solid #111;outline:2px solid #fff;outline-offset:0;border-radius:12px;font:400 22px Lobster,cursive;box-shadow:0 5px 0 #111}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #111}
+.btn.alt{background:#36363c;color:var(--ink);outline:0;border:2px solid #4a4a52;font:600 15px Rubik,sans-serif;box-shadow:none}
+.keys button{background:#36363c;border:2px solid #4a4a52;color:#fff;border-radius:10px}
+.keys button:hover{border-color:var(--yl)}
+.fb.ok,.fb.no,.fb.near{border-radius:14px;border:2px solid;border-left-width:8px}
+.fb.ok{background:#1f3326;border-color:var(--gr)}.fb.no{background:#3a2030;border-color:var(--pk)}.fb.near{background:#3a3418;border-color:var(--yl)}
+.verdict{font:400 24px Lobster,cursive}.verdict.ok{color:var(--gr)}.verdict.no{color:var(--pk)}.verdict.near{color:var(--yl)}
+.right{color:#fff}.mine s{color:var(--pk)}
+.what b{background:var(--yl);color:#111}
+.rules{color:#d6d4cf;opacity:1}
+.side{background:#25252a;border:2px solid #3e3e45;border-radius:16px}
+.side h2{font:400 22px Lobster,cursive;color:var(--cy)}
+.side td{border-bottom-color:#3a3a40;color:#eee}.side td:first-child{color:var(--mute)}
+.side tr.hi td{background:linear-gradient(90deg,#ff2e93,#ff7a1a);color:#111}.side tr.hi td:first-child{color:#111}
+.side .empty{color:var(--mute)}.side .empty b{font-family:Lobster,cursive;color:var(--yl)}
+.mix{border-bottom-color:#3a3a40}
+.mix h2,.prog h2{font:400 clamp(34px,4.6vw,50px)/1.1 Lobster,cursive;background:linear-gradient(172deg,#ffe600 20%,#39ff3a 50%,#ff7a1a 56%,#ff2e93 90%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(2px 2px 0 #111) drop-shadow(-1px -1px 0 #111) drop-shadow(1px -1px 0 #111) drop-shadow(-1px 1px 0 #111)}
+.presets button{border:2px solid #4a4a52;border-radius:999px;color:var(--ink);background:#2d2d32}
+.presets button:hover{background:var(--yl);color:#111;border-color:#111}
+.grp{background:#2b2b30;border:2px solid #3a3a40;border-radius:16px}
+.grp h3{font:400 20px Lobster,cursive;color:var(--cy)}
+.chip{background:#34343a;border-radius:10px;color:#a9a7a2}
+.chip[aria-pressed=true]{background:#24382a;border-color:var(--gr);color:#fff}
+.chip[aria-pressed=true]::before{background-color:var(--gr);border-color:var(--gr)}
+.track{background:#36363c}
+.reset{color:var(--mute)}
+@media(max-width:600px){.pst{opacity:.8}.logo-wrap{padding:6px 26px 12px}}
+
+.top h1.banner{margin:4px auto 6px;padding:0;font-size:0;line-height:0}
+.banner img{display:block;width:min(100%,780px);height:auto;margin:0 auto;transform:rotate(-3deg);filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+
+.stats{border:2px solid #111;background:#2a2a2f;box-shadow:0 0 0 2px #45454d,0 12px 24px rgba(0,0,0,.55);transform:rotate(-1.5deg)}
+.stat{border-left-color:#45454c}
+
+/* ---- poster wall behind the whole page ---- */
+body{position:relative;background:#222226}
+.wall{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.hero,.mix,.prog{position:relative;z-index:1}
+.top{overflow:visible;background:none}
+.top::after{display:none}
+.mix{border-bottom:0}
+
+.panel{background:#2d2d32;border:2px solid #3e3e45;border-radius:20px;padding:clamp(18px,4vw,36px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.mix{padding:0 0 32px}.prog{padding:0 0 64px}
+.panel .grp{background:#26262b}
+.panel .sub{margin-bottom:18px}
+
+.rcol{display:flex;flex-direction:column;gap:16px;align-self:start;min-width:0}
+.rcol .side{align-self:stretch}
+.card .stats{display:flex;margin:0;transform:none;background:#25252a;border:2px solid #3e3e45;border-radius:16px;box-shadow:none;overflow:hidden}
+.card .stat{flex:1;padding:12px 8px;border-left:2px solid #3e3e45}.card .stat:first-child{border-left:0}
+.top .wrap{padding-bottom:clamp(16px,3vw,28px)}
+
+.h2b{margin-top:28px}
+.wk{display:inline-block;font-size:11px;color:var(--mute);border:1px solid #45454c;border-radius:6px;padding:0 5px;margin-right:4px;vertical-align:1px}
+
+.all{display:inline-flex;align-items:center;gap:9px;background:none;border:0;padding:4px 2px;margin:-4px 0 0 -2px;min-height:36px;font:inherit;color:inherit;cursor:pointer;border-radius:8px}
+.all::before{content:'';width:16px;height:16px;border-radius:5px;border:2px solid #6b6b74;flex:none}
+.all[aria-pressed=true]::before{background:var(--gr) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 7.5 6 10l5-6' fill='none' stroke='%23111' stroke-width='2.2'/%3E%3C/svg%3E") center/100%;border-color:var(--gr)}
+.all[aria-pressed=mixed]::before{background:linear-gradient(var(--gr),var(--gr)) center/8px 2.5px no-repeat;border-color:var(--gr)}
+.all:hover::before{border-color:var(--gr)}
+.all.nope{animation:nope .3s}
+@keyframes nope{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+</style>
+<script>
+{
+const $=id=>document.getElementById(id);
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ACC={a:'á',e:'é',i:'í',o:'ó',u:'ú'},UN={á:'a',é:'e',í:'i',ó:'o',ú:'u'};
+const strip=s=>s.replace(/[áéíóú]/g,c=>UN[c]);
+const stripH=s=>s.replace(/[áéíóú]/g,(c,j)=>(c=='í'||c=='ú')&&(/[aeoáéó]/.test(s[j-1]||'')||/[aeoáéó]/.test(s[j+1]||''))?c:UN[c]);
+const altV=a=>Object.assign({g:'reg'},V.find(x=>x.i==a.i)||{},a);
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+
+/* ---------- verbs ----------
+ en: English template, head word first. {d} direct object, {i} indirect object, [..] only when there is an indirect object.
+ ep: [past, past participle] of the head word. io1: template for indirect object alone.
+ t: '' none, d = things, dp = people, io = things + indirect object. o: 'spanish|english' nouns. c: optional Spanish complement. ni: no commands. */
+const V=[
+ {i:'comprar',en:'buy {d}[ for {i}]',ep:['bought','bought'],g:'reg',t:'io',o:['el pan|the bread', 'la camisa|the shirt', 'los zapatos|the shoes', 'las flores|the flowers', 'el regalo|the gift', 'la leche|the milk', 'los boletos/los billetes/las entradas|the tickets', 'las manzanas|the apples', 'el celular/el teléfono/el móvil|the phone', 'la bolsa|the bag', 'los libros|the books', 'las galletas|the cookies']},
+ {i:'mandar',alt:[{i:'enviar',pr:['envío','envías','envía','enviamos','enviáis','envían'],su:['envíe','envíes','envíe','enviemos','enviéis','envíen']}],en:'send {d}[ to {i}]',ep:['sent','sent'],g:'reg',t:'io',o:['el paquete|the package', 'la foto|the photo', 'los mensajes|the messages', 'las invitaciones|the invitations', 'el correo/el email/el mail|the email', 'la carta|the letter', 'los documentos|the documents', 'las fotos|the photos', 'el enlace/el link|the link', 'la dirección|the address', 'los archivos|the files', 'las flores|the flowers']},
+ {i:'prestar',en:'lend {d}[ to {i}]',ep:['lent','lent'],g:'reg',t:'io',o:['el carro/el coche/el auto|the car', 'la bici/la bicicleta|the bike', 'los apuntes|the notes', 'las llaves|the keys', 'el dinero|the money', 'la pluma/el bolígrafo/la lapicera|the pen', 'los libros|the books', 'las tijeras|the scissors', 'el paraguas|the umbrella', 'la computadora/el ordenador|the computer', 'los audífonos/los auriculares|the headphones', 'las sillas|the chairs']},
+ {i:'enseñar',en:'teach {d}[ to {i}]',ep:['taught','taught'],g:'reg',t:'io',o:['el idioma|the language', 'la canción|the song', 'los verbos|the verbs', 'las reglas|the rules', 'el baile|the dance', 'la lección|the lesson', 'los números|the numbers', 'las palabras|the words', 'el truco|the trick', 'la receta|the recipe', 'los colores|the colors', 'las tablas|the times tables']},
+ {i:'preparar',en:'prepare {d}[ for {i}]',ep:['prepared','prepared'],g:'reg',t:'io',o:['el café|the coffee', 'la cena|the dinner', 'los sándwiches|the sandwiches', 'las maletas|the suitcases', 'el desayuno|the breakfast', 'la comida|the food', 'los tacos|the tacos', 'las bebidas|the drinks', 'el té|the tea', 'la sopa|the soup', 'los documentos|the documents', 'las arepas|the arepas']},
+ {i:'vender',en:'sell {d}[ to {i}]',ep:['sold','sold'],g:'reg',t:'io',o:['el departamento/el apartamento/el piso|the apartment', 'la moto/la motocicleta|the motorcycle', 'los boletos/los billetes/las entradas|the tickets', 'las computadoras/los ordenadores|the computers', 'el carro/el coche/el auto|the car', 'la casa|the house', 'los muebles|the furniture', 'las fotos|the photos', 'el sofá|the sofa', 'la bici/la bicicleta|the bike', 'los libros|the books', 'las camisetas/las playeras/las remeras|the T-shirts']},
+ {i:'escribir',en:'write {d}[ to {i}]',io1:'write to {i}',ep:['wrote','written'],g:'reg',t:'io',pa:'escrito',o:['el correo/el email/el mail|the email', 'la carta|the letter', 'los mensajes|the messages', 'las postales|the postcards', 'el poema|the poem', 'la nota|the note', 'los cuentos|the stories', 'las instrucciones|the instructions', 'el informe/el reporte|the report', 'la lista|the list', 'los números|the numbers', 'las respuestas|the answers']},
+ {i:'abrir',en:'open {d}[ for {i}]',ep:['opened','opened'],g:'reg',t:'io',pa:'abierto',o:['el regalo|the gift', 'la puerta|the door', 'los paquetes|the packages', 'las ventanas|the windows', 'el libro|the book', 'la caja|the box', 'los cajones|the drawers', 'las cartas|the letters', 'el sobre|the envelope', 'la botella|the bottle', 'los archivos|the files', 'las cortinas|the curtains']},
+ {i:'ayudar',en:'help {d}',ep:['helped','helped'],g:'reg',t:'dp'},
+ {i:'llamar',en:'call {d}',ep:['called','called'],g:'reg',t:'dp'},
+ {i:'invitar',en:'invite {d}',ep:['invited','invited'],g:'reg',t:'dp'},
+ {i:'esperar',en:'wait for {d}',ep:['waited','waited'],g:'reg',t:'dp'},
+ {i:'comer',en:'eat {d}',ep:['ate','eaten'],g:'reg',t:'d',o:['el pastel/la torta|the cake', 'la sopa|the soup', 'los tacos|the tacos', 'las galletas|the cookies', 'el pollo|the chicken', 'la ensalada|the salad', 'los frijoles|the beans', 'las papas/las patatas|the potatoes', 'el arroz|the rice', 'la pizza|the pizza', 'los tamales|the tamales', 'las manzanas|the apples']},
+ {i:'beber',alt:[{i:'tomar'}],en:'drink {d}',ep:['drank','drunk'],g:'reg',t:'d',o:['el jugo/el zumo|the juice', 'la leche|the milk', 'los refrescos/las sodas/las gaseosas|the sodas', 'las cervezas|the beers', 'el café|the coffee', 'la limonada|the lemonade', 'los batidos/los licuados|the smoothies', 'las bebidas|the drinks', 'el té|the tea', 'la horchata|the horchata', 'los tragos|the cocktails', 'las aguas frescas|the aguas frescas']},
+ {i:'aprender',en:'learn {d}',ep:['learned','learned'],g:'reg',t:'d',o:['el idioma|the language', 'la canción|the song', 'los verbos|the verbs', 'las reglas|the rules', 'el poema|the poem', 'la lección|the lesson', 'los números|the numbers', 'las palabras|the words', 'el baile|the dance', 'la receta|the recipe', 'los pasos|the steps', 'las fórmulas|the formulas']},
+ {i:'romper',alt:[{i:'quebrar',s:'ie'}],en:'break {d}',ep:['broke','broken'],g:'reg',t:'d',pa:'roto',o:['el vaso|the glass', 'la taza|the cup', 'los platos|the plates', 'las botellas|the bottles', 'el espejo|the mirror', 'la ventana|the window', 'los lentes/los anteojos/las gafas|the glasses', 'las sillas|the chairs', 'el celular/el teléfono/el móvil|the phone', 'la lámpara|the lamp', 'los juguetes|the toys', 'las reglas|the rules']},
+ {i:'hablar',alt:[{i:'conversar',noio:1}],en:'talk',io1:'talk to {i}',ep:['talked','talked'],g:'reg',t:''},
+ {i:'vivir',en:'live here',c:['aquí','acá'],ep:['lived','lived'],g:'reg',t:''},
+ {i:'trabajar',alt:[{i:'chambear'}],en:'work',ep:['worked','worked'],g:'reg',t:''},
+ {i:'pensar',en:'think',ep:['thought','thought'],g:'stem',s:'ie',t:''},
+ {i:'recomendar',en:'recommend {d}[ to {i}]',ep:['recommended','recommended'],g:'stem',s:'ie',t:'io',o:['el restaurante|the restaurant', 'la película|the movie', 'los libros|the books', 'las series|the series', 'el hotel|the hotel', 'la playa|the beach', 'los tacos|the tacos', 'las canciones|the songs', 'el libro|the book', 'la canción|the song', 'los museos|the museums', 'las tiendas|the stores']},
+ {i:'cerrar',en:'close {d}',ep:['closed','closed'],g:'stem',s:'ie',t:'d',o:['el armario/el clóset/el ropero|the closet', 'la puerta|the door', 'los cajones|the drawers', 'las cajas|the boxes', 'el libro|the book', 'la ventana|the window', 'los archivos|the files', 'las ventanas|the windows', 'el refri/el refrigerador/la nevera|the fridge', 'la tienda|the store', 'los negocios|the shops', 'las cortinas|the curtains']},
+ {i:'mostrar',alt:[{i:'enseñar'}],en:'show {d}[ to {i}]',ep:['showed','shown'],g:'stem',s:'ue',t:'io',o:['el camino|the way', 'la foto|the photo', 'los planos|the plans', 'las notas/las calificaciones|the grades', 'el mapa|the map', 'la casa|the house', 'los documentos|the documents', 'las fotos|the photos', 'el video|the video', 'la ciudad|the city', 'los resultados|the results', 'las cartas|the letters']},
+ {i:'devolver',alt:[{i:'regresar'}],en:'give {d} back[ to {i}]',ep:['gave','given'],g:'stem',s:'ue',t:'io',pa:'devuelto',o:['el dinero|the money', 'la llave|the key', 'los libros|the books', 'las películas|the movies', 'el libro|the book', 'la bici/la bicicleta|the bike', 'los platos|the dishes', 'las llaves|the keys', 'el carro/el coche/el auto|the car', 'la chaqueta/la chamarra/la campera|the jacket', 'los zapatos|the shoes', 'las sillas|the chairs']},
+ {i:'encontrar',alt:[{i:'hallar'}],en:'find {d}',ep:['found','found'],g:'stem',s:'ue',t:'d',o:['el celular/el teléfono/el móvil|the phone', 'la cartera/la billetera|the wallet', 'los boletos/los billetes/las entradas|the tickets', 'las llaves|the keys', 'el anillo|the ring', 'la llave|the key', 'los lentes/los anteojos/las gafas|the glasses', 'las fotos|the photos', 'el libro|the book', 'la dirección|the address', 'los documentos|the documents', 'las tijeras|the scissors']},
+ {i:'volver',alt:[{i:'regresar'}],en:'go back',ep:['went','gone'],g:'stem',s:'ue',t:'',pa:'vuelto'},
+ {i:'dormir',en:'sleep',ep:['slept','slept'],g:'stem',s:'ue',t:''},
+ {i:'pedir',en:'ask[ {i}] for {d}',ep:['asked','asked'],g:'stem',s:'i',t:'io',o:['el menú|the menu', 'la cuenta|the check', 'los platos|the dishes', 'las bebidas|the drinks', 'el postre|the dessert', 'la sopa|the soup', 'los tacos|the tacos', 'las enchiladas|the enchiladas', 'el café|the coffee', 'la pizza|the pizza', 'los documentos|the documents', 'las llaves|the keys']},
+ {i:'servir',en:'serve {d}[ to {i}]',ep:['served','served'],g:'stem',s:'i',t:'io',o:['el vino|the wine', 'la sopa|the soup', 'los postres|the desserts', 'las papas/las patatas|the potatoes', 'el café|the coffee', 'la cena|the dinner', 'los tacos|the tacos', 'las bebidas|the drinks', 'el arroz|the rice', 'la ensalada|the salad', 'los frijoles|the beans', 'las tortillas|the tortillas']},
+ {i:'preferir',en:'prefer {d}',ep:['preferred','preferred'],g:'stem',s:'ie',t:'d',ni:1,o:['el té|the tea', 'la playa|the beach', 'los perros|the dogs', 'las ciudades|the cities', 'el café|the coffee', 'la montaña|the mountain', 'los gatos|the cats', 'las películas|the movies', 'el campo|the countryside', 'la pizza|the pizza', 'los libros|the books', 'las frutas|the fruits']},
+ {i:'jugar',en:'play',ep:['played','played'],g:'stem',s:'ju',t:''},
+ {i:'empezar',alt:[{i:'comenzar',s:'ie'}],en:'start {d}',ep:['started','started'],g:'stem',s:'ie',t:'d',o:['el proyecto|the project', 'la clase|the class', 'los ejercicios|the exercises', 'las lecciones|the lessons', 'el libro|the book', 'la tarea|the homework', 'los cursos|the courses', 'las clases|the classes', 'el viaje|the trip', 'la reunión|the meeting', 'los estudios|the studies', 'las pruebas|the tests']},
+ {i:'almorzar',en:'have lunch',ep:['had','had'],g:'stem',s:'ue',t:''},
+ {i:'buscar',en:'look for {d}',ep:['looked','looked'],g:'spell',t:'dp'},
+ {i:'explicar',en:'explain {d}[ to {i}]',ep:['explained','explained'],g:'spell',t:'io',o:['el problema|the problem', 'la regla|the rule', 'los ejercicios|the exercises', 'las respuestas|the answers', 'el plan|the plan', 'la situación|the situation', 'los resultados|the results', 'las instrucciones|the instructions', 'el chiste|the joke', 'la lección|the lesson', 'los cambios|the changes', 'las razones|the reasons']},
+ {i:'sacar',en:'take {d} out',ep:['took','taken'],g:'spell',t:'d',o:['el dinero|the money', 'la basura|the trash', 'los libros|the books', 'las sillas|the chairs', 'el carro/el coche/el auto|the car', 'la ropa|the clothes', 'los platos|the plates', 'las bolsas|the bags', 'el pastel/la torta|the cake', 'la comida|the food', 'los juguetes|the toys', 'las maletas|the suitcases']},
+ {i:'pagar',en:'pay {d}[ to {i}]',io1:'pay {i}',ep:['paid','paid'],g:'spell',t:'io',o:['el taxi|the taxi', 'la renta/el alquiler|the rent', 'los gastos|the expenses', 'las multas|the fines', 'el café|the coffee', 'la cuenta|the bill', 'los boletos/los billetes/las entradas|the tickets', 'las facturas/los recibos|the bills', 'el almuerzo|the lunch', 'la cena|the dinner', 'los impuestos|the taxes', 'las compras|the groceries']},
+ {i:'entregar',en:'hand {d} in[ to {i}]',ep:['handed','handed'],g:'spell',t:'io',o:['el reporte/el informe|the report', 'la tarea|the homework', 'los exámenes|the exams', 'las llaves|the keys', 'el paquete|the package', 'la carta|the letter', 'los documentos|the documents', 'las tareas|the assignments', 'el proyecto|the project', 'la llave|the key', 'los formularios|the forms', 'las fotos|the photos']},
+ {i:'llegar',en:'arrive',ep:['arrived','arrived'],g:'spell',t:''},
+ {i:'organizar',en:'organize {d}',ep:['organized','organized'],g:'spell',t:'d',o:['el viaje|the trip', 'la fiesta|the party', 'los archivos|the files', 'las reuniones|the meetings', 'el evento|the event', 'la cena|the dinner', 'los documentos|the documents', 'las fotos|the photos', 'el cuarto/la habitación|the room', 'la boda|the wedding', 'los libros|the books', 'las clases|the classes']},
+ {i:'conocer',en:'know {d}',ep:['knew','known'],g:'spell',zc:1,t:'dp',ni:1},
+ {i:'ofrecer',en:'offer {d}[ to {i}]',ep:['offered','offered'],g:'spell',zc:1,t:'io',o:['el puesto/el trabajo/el empleo|the job', 'la ayuda|the help', 'los dulces/los caramelos|the candy', 'las bebidas|the drinks', 'el café|the coffee', 'la oportunidad|the opportunity', 'los descuentos|the discounts', 'las galletas|the cookies', 'el asiento|the seat', 'la casa|the house', 'los boletos/los billetes/las entradas|the tickets', 'las flores|the flowers']},
+ {i:'escoger',alt:[{i:'elegir',s:'i'}],en:'choose {d}',ep:['chose','chosen'],g:'spell',t:'d',o:['el color|the color', 'la mesa|the table', 'los regalos|the gifts', 'las fechas|the dates', 'el restaurante|the restaurant', 'la película|the movie', 'los libros|the books', 'las canciones|the songs', 'el vestido|the dress', 'la música|the music', 'los zapatos|the shoes', 'las flores|the flowers']},
+ {i:'leer',en:'read {d}',ep:['read','read'],g:'spell',t:'d',pt:['leí','leíste','leyó','leímos','leísteis','leyeron'],o:['el periódico|the newspaper', 'la novela|the novel', 'los poemas|the poems', 'las revistas|the magazines', 'el libro|the book', 'la carta|the letter', 'los mensajes|the messages', 'las instrucciones|the instructions', 'el correo/el email/el mail|the email', 'la noticia|the news story', 'los cuentos|the stories', 'las reglas|the rules']},
+ {i:'ser',en:'be from Mexico',c:'de México',g:'irr',t:'',ni:1,pr:['soy','eres','es','somos','sois','son'],pt:['fui','fuiste','fue','fuimos','fuisteis','fueron'],im:['era','eras','era','éramos','erais','eran'],ss:'se',tu:'sé'},
+ {i:'estar',en:'be at home',c:'en casa',g:'irr',t:'',pr:['estoy','estás','está','estamos','estáis','están'],ps:'estuv',su:['esté','estés','esté','estemos','estéis','estén'],tu:'está'},
+ {i:'ir',en:'go to the beach',c:'a la playa',ep:['went','gone'],g:'irr',t:'',pr:['voy','vas','va','vamos','vais','van'],pt:['fui','fuiste','fue','fuimos','fuisteis','fueron'],im:['iba','ibas','iba','íbamos','ibais','iban'],ss:'vay',tu:'ve'},
+ {i:'tener',en:'have {d}',ep:['had','had'],g:'irr',s:'ie',yo:'tengo',ps:'tuv',fu:'tendr',tu:'ten',t:'d',ni:1,o:['el dinero|the money', 'la llave|the key', 'los boletos/los billetes/las entradas|the tickets', 'las fotos|the photos', 'el pasaporte|the passport', 'la dirección|the address', 'los documentos|the documents', 'las llaves|the keys', 'el número|the number', 'la receta|the recipe', 'los libros|the books', 'las respuestas|the answers']},
+ {i:'hacer',en:'make {d}[ for {i}]',ep:['made','made'],g:'irr',yo:'hago',ps:'hic',fu:'har',tu:'haz',pa:'hecho',t:'io',o:['el pastel/la torta|the cake', 'la cena|the dinner', 'los sándwiches|the sandwiches', 'las galletas|the cookies', 'el café|the coffee', 'la tarea|the homework', 'los tacos|the tacos', 'las tortillas|the tortillas', 'el desayuno|the breakfast', 'la comida|the food', 'los planes|the plans', 'las camas|the beds']},
+ {i:'decir',alt:[{i:'contar',s:'ue'}],en:'tell {d}[ to {i}]',io1:'tell {i}',ep:['told','told'],g:'irr',s:'i',yo:'digo',ps:'dij',fu:'dir',tu:'di',pa:'dicho',t:'io',o:['el secreto|the secret', 'la verdad|the truth', 'los nombres|the names', 'las respuestas|the answers', 'el número|the number', 'la dirección|the address', 'los detalles|the details', 'las palabras|the words', 'el precio|the price', 'la hora|the time', 'los resultados|the results', 'las noticias|the news']},
+ {i:'poner',en:'put {d} there',c:['ahí','allí','allá'],ep:['put','put'],g:'irr',yo:'pongo',ps:'pus',fu:'pondr',tu:'pon',pa:'puesto',t:'d',o:['el abrigo|the coat', 'la chaqueta/la chamarra/la campera|the jacket', 'los platos|the plates', 'las cosas|the things', 'el libro|the book', 'la caja|the box', 'los zapatos|the shoes', 'las sillas|the chairs', 'el celular/el teléfono/el móvil|the phone', 'la lámpara|the lamp', 'los vasos|the glasses', 'las flores|the flowers']},
+ {i:'venir',en:'come',ep:['came','come'],g:'irr',s:'ie',yo:'vengo',ps:'vin',fu:'vendr',tu:'ven',t:''},
+ {i:'salir',en:'go out',ep:['went','gone'],g:'irr',yo:'salgo',fu:'saldr',tu:'sal',t:''},
+ {i:'dar',en:'give {d}[ to {i}]',ep:['gave','given'],g:'irr',t:'io',pr:['doy','das','da','damos','dais','dan'],pt:['di','diste','dio','dimos','disteis','dieron'],su:['dé','des','dé','demos','deis','den'],o:['el regalo|the gift', 'la llave|the key', 'los boletos/los billetes/las entradas|the tickets', 'las flores|the flowers', 'el dinero|the money', 'la dirección|the address', 'los libros|the books', 'las fotos|the photos', 'el número|the number', 'la noticia|the news story', 'los documentos|the documents', 'las llaves|the keys']},
+ {i:'ver',en:'see {d}',ep:['saw','seen'],g:'irr',t:'dp',ni:1,pr:['veo','ves','ve','vemos','veis','ven'],pt:['vi','viste','vio','vimos','visteis','vieron'],im:['veía','veías','veía','veíamos','veíais','veían'],pa:'visto'},
+ {i:'saber',en:'know {d}',ep:['knew','known'],g:'irr',yo:'sé',ps:'sup',fu:'sabr',ss:'sep',t:'d',ni:1,o:['el secreto|the secret', 'la respuesta|the answer', 'los detalles|the details', 'las fechas|the dates', 'el nombre|the name', 'la dirección|the address', 'los números|the numbers', 'las reglas|the rules', 'el número|the number', 'la verdad|the truth', 'los resultados|the results', 'las respuestas|the answers']},
+ {i:'querer',en:'want {d}',ep:['wanted','wanted'],g:'irr',s:'ie',ps:'quis',fu:'querr',ni:1,t:'d',o:['el carro/el coche/el auto|the car', 'la casa|the house', 'los libros|the books', 'las fotos|the photos', 'el pastel/la torta|the cake', 'la bici/la bicicleta|the bike', 'los zapatos|the shoes', 'las flores|the flowers', 'el celular/el teléfono/el móvil|the phone', 'la camisa|the shirt', 'los boletos/los billetes/las entradas|the tickets', 'las galletas|the cookies']},
+ {i:'traer',en:'bring {d}[ to {i}]',ep:['brought','brought'],g:'irr',yo:'traigo',ps:'traj',t:'io',o:['el vino|the wine', 'la comida|the food', 'los documentos|the documents', 'las sillas|the chairs', 'el pastel/la torta|the cake', 'la cerveza|the beer', 'los platos|the plates', 'las bebidas|the drinks', 'el postre|the dessert', 'la ensalada|the salad', 'los vasos|the glasses', 'las llaves|the keys']},
+ {i:'lavar',en:'wash {d}',ep:['washed', 'washed'],g:'reg',t:'d',o:['el carro/el coche/el auto|the car', 'el piso|the floor', 'el suéter|the sweater', 'la ropa|the clothes', 'la camisa|the shirt', 'la bici/la bicicleta|the bike', 'los platos|the dishes', 'los vasos|the glasses', 'los calcetines|the socks', 'las tazas|the cups', 'las sábanas|the sheets', 'las ventanas|the windows']},
+ {i:'limpiar',en:'clean {d}',ep:['cleaned', 'cleaned'],g:'reg',t:'d',o:['el baño|the bathroom', 'el cuarto/la habitación|the room', 'el piso|the floor', 'la cocina|the kitchen', 'la mesa|the table', 'la casa|the house', 'los zapatos|the shoes', 'los muebles|the furniture', 'los lentes/los anteojos/las gafas|the glasses', 'las ventanas|the windows', 'las paredes|the walls', 'las sillas|the chairs']},
+ {i:'cocinar',en:'cook {d}[ for {i}]',ep:['cooked', 'cooked'],g:'reg',t:'io',o:['el arroz|the rice', 'el pollo|the chicken', 'el pescado|the fish', 'la cena|the dinner', 'la sopa|the soup', 'la carne|the meat', 'los frijoles|the beans', 'los huevos|the eggs', 'los tamales|the tamales', 'las papas/las patatas|the potatoes', 'las verduras|the vegetables', 'las arepas|the arepas']},
+ {i:'usar',alt:[{i:'utilizar'}],en:'use {d}',ep:['used', 'used'],g:'reg',t:'d',o:['el celular/el teléfono/el móvil|the phone', 'el diccionario|the dictionary', 'el carro/el coche/el auto|the car', 'la computadora/el ordenador|the computer', 'la cocina|the kitchen', 'la bici/la bicicleta|the bike', 'los lentes/los anteojos/las gafas|the glasses', 'los audífonos/los auriculares|the headphones', 'los platos|the plates', 'las tijeras|the scissors', 'las toallas|the towels', 'las llaves|the keys']},
+ {i:'llevar',en:'take {d}[ to {i}]',ep:['took', 'taken'],g:'reg',t:'io',o:['el regalo|the gift', 'el paquete|the package', 'el pastel/la torta|the cake', 'la comida|the food', 'la carta|the letter', 'la mochila|the backpack', 'los libros|the books', 'los documentos|the documents', 'los platos|the dishes', 'las flores|the flowers', 'las sillas|the chairs', 'las bebidas|the drinks']},
+ {i:'cantar',en:'sing {d}[ to {i}]',ep:['sang', 'sung'],g:'reg',t:'io',o:['el himno|the anthem', 'el bolero|the bolero', 'el coro|the chorus', 'la canción|the song', 'la cumbia|the cumbia', 'la ranchera|the ranchera', 'los villancicos|the carols', 'los boleros|the boleros', 'los corridos|the corridos', 'las canciones|the songs', 'las mañanitas|the birthday song', 'las rancheras|the rancheras']},
+ {i:'visitar',en:'visit {d}',ep:['visited', 'visited'],g:'reg',t:'dp'},
+ {i:'escuchar',en:'listen to {d}',ep:['listened', 'listened'],g:'reg',t:'d',o:['el disco|the album', 'el podcast|the podcast', 'el programa|the show', 'la música|the music', 'la radio|the radio', 'la canción|the song', 'los mensajes|the messages', 'los audios|the voice messages', 'los discos|the records', 'las noticias|the news', 'las canciones|the songs', 'las instrucciones|the instructions']},
+ {i:'mirar',alt:[{i:'ver'}],en:'watch {d}',ep:['watched', 'watched'],g:'reg',t:'d',o:['el partido|the game', 'el programa|the show', 'el video|the video', 'la película|the movie', 'la serie|the series', 'la tele/la televisión|the TV', 'los partidos|the games', 'los videos|the videos', 'los noticieros|the newscasts', 'las películas|the movies', 'las estrellas|the stars', 'las noticias|the news']},
+ {i:'olvidar',en:'forget {d}',ep:['forgot', 'forgotten'],g:'reg',t:'d',o:['el número|the number', 'el nombre|the name', 'el pasaporte|the passport', 'la llave|the key', 'la dirección|the address', 'la cartera/la billetera|the wallet', 'los boletos/los billetes/las entradas|the tickets', 'los documentos|the documents', 'los lentes/los anteojos/las gafas|the glasses', 'las llaves|the keys', 'las fechas|the dates', 'las palabras|the words']},
+ {i:'ganar',en:'win {d}',ep:['won', 'won'],g:'reg',t:'d',o:['el partido|the game', 'el premio|the prize', 'el concurso|the contest', 'la carrera|the race', 'la apuesta|the bet', 'la elección|the election', 'los partidos|the games', 'los premios|the prizes', 'los puntos|the points', 'las carreras|the races', 'las medallas|the medals', 'las elecciones|the elections']},
+ {i:'cambiar',en:'change {d}',ep:['changed', 'changed'],g:'reg',t:'d',o:['el plan|the plan', 'el horario|the schedule', 'el color|the color', 'la fecha|the date', 'la contraseña|the password', 'la llanta|the tire', 'los planes|the plans', 'los muebles|the furniture', 'los números|the numbers', 'las reglas|the rules', 'las sábanas|the sheets', 'las fechas|the dates']},
+ {i:'terminar',alt:[{i:'acabar'}],en:'finish {d}',ep:['finished', 'finished'],g:'reg',t:'d',o:['el libro|the book', 'el proyecto|the project', 'el trabajo|the work', 'la tarea|the homework', 'la carrera|the degree', 'la comida|the food', 'los ejercicios|the exercises', 'los estudios|the studies', 'los informes/los reportes|the reports', 'las lecciones|the lessons', 'las pruebas|the tests', 'las galletas|the cookies']},
+ {i:'necesitar',en:'need {d}',ep:['needed', 'needed'],g:'reg',t:'d',ni:1,o:['el dinero|the money', 'el carro/el coche/el auto|the car', 'el pasaporte|the passport', 'la llave|the key', 'la ayuda|the help', 'la dirección|the address', 'los documentos|the documents', 'los boletos/los billetes/las entradas|the tickets', 'los libros|the books', 'las llaves|the keys', 'las tijeras|the scissors', 'las fotos|the photos']},
+ {i:'guardar',en:'put {d} away',ep:['put', 'put'],g:'reg',t:'d',o:['el dinero|the money', 'el abrigo|the coat', 'el celular/el teléfono/el móvil|the phone', 'la ropa|the clothes', 'la comida|the food', 'la bici/la bicicleta|the bike', 'los platos|the dishes', 'los juguetes|the toys', 'los libros|the books', 'las cosas|the things', 'las llaves|the keys', 'las fotos|the photos']},
+ {i:'arreglar',alt:[{i:'reparar'},{i:'componer',yo:'compongo',ps:'compus',fu:'compondr',tu:'compón',pa:'compuesto'}],en:'fix {d}[ for {i}]',ep:['fixed', 'fixed'],g:'reg',t:'io',o:['el carro/el coche/el auto|the car', 'el celular/el teléfono/el móvil|the phone', 'el techo|the roof', 'la bici/la bicicleta|the bike', 'la puerta|the door', 'la computadora/el ordenador|the computer', 'los frenos|the brakes', 'los zapatos|the shoes', 'los lentes/los anteojos/las gafas|the glasses', 'las sillas|the chairs', 'las luces|the lights', 'las ventanas|the windows']},
+ {i:'contestar',alt:[{i:'responder'}],en:'answer {d}',ep:['answered', 'answered'],g:'reg',t:'d',io1:'answer {i}',o:['el correo/el email/el mail|the email', 'el teléfono|the phone', 'el mensaje|the message', 'la pregunta|the question', 'la carta|the letter', 'la llamada|the call', 'los mensajes|the messages', 'los correos|the emails', 'los ejercicios|the exercises', 'las preguntas|the questions', 'las cartas|the letters', 'las llamadas|the calls']},
+ {i:'estudiar',en:'study {d}',ep:['studied', 'studied'],g:'reg',t:'d',o:['el idioma|the language', 'el capítulo|the chapter', 'el mapa|the map', 'la lección|the lesson', 'la gramática|the grammar', 'la teoría|the theory', 'los verbos|the verbs', 'los apuntes|the notes', 'los números|the numbers', 'las reglas|the rules', 'las palabras|the words', 'las fechas|the dates']},
+ {i:'recibir',en:'receive {d}',ep:['received', 'received'],g:'reg',t:'d',ni:1,o:['el paquete|the package', 'el regalo|the gift', 'el mensaje|the message', 'la carta|the letter', 'la invitación|the invitation', 'la noticia|the news story', 'los correos|the emails', 'los documentos|the documents', 'los resultados|the results', 'las flores|the flowers', 'las cartas|the letters', 'las fotos|the photos']},
+ {i:'compartir',en:'share {d}[ with {i}]',ep:['shared', 'shared'],g:'reg',t:'io',o:['el pastel/la torta|the cake', 'el carro/el coche/el auto|the car', 'el secreto|the secret', 'la comida|the food', 'la pizza|the pizza', 'la foto|the photo', 'los dulces/los caramelos|the candy', 'los apuntes|the notes', 'los juguetes|the toys', 'las fotos|the photos', 'las galletas|the cookies', 'las noticias|the news']},
+ {i:'manejar',alt:[{i:'conducir',zc:1,ps:'conduj'}],en:'drive {d}',ep:['drove', 'driven'],g:'reg',t:'d',o:['el carro/el coche/el auto|the car', 'el camión|the truck', 'el autobús/el bus|the bus', 'la camioneta|the van', 'la moto/la motocicleta|the motorcycle', 'la ambulancia|the ambulance', 'los carros/los coches/los autos|the cars', 'los camiones|the trucks', 'los taxis|the taxis', 'las motos|the motorcycles', 'las camionetas|the vans', 'las ambulancias|the ambulances']},
+ {i:'correr',en:'run',ep:['ran', 'run'],g:'reg',t:''},
+ {i:'nadar',en:'swim',ep:['swam', 'swum'],g:'reg',t:''},
+ {i:'bailar',en:'dance',ep:['danced', 'danced'],g:'reg',t:''},
+ {i:'viajar',en:'travel',ep:['traveled', 'traveled'],g:'reg',t:''},
+ {i:'descansar',en:'rest',ep:['rested', 'rested'],g:'reg',t:''},
+ {i:'caminar',alt:[{i:'andar',ps:'anduv'}],en:'walk',ep:['walked', 'walked'],g:'reg',t:''},
+ {i:'llorar',en:'cry',ep:['cried', 'cried'],g:'reg',t:''},
+ {i:'entender',alt:[{i:'comprender'}],en:'understand {d}',ep:['understood', 'understood'],g:'stem',t:'d',s:'ie',ni:1,o:['el problema|the problem', 'el chiste|the joke', 'el plan|the plan', 'la pregunta|the question', 'la regla|the rule', 'la situación|the situation', 'los ejercicios|the exercises', 'los cambios|the changes', 'los resultados|the results', 'las instrucciones|the instructions', 'las reglas|the rules', 'las palabras|the words']},
+ {i:'contar',en:'count {d}',ep:['counted', 'counted'],g:'stem',t:'d',s:'ue',o:['el dinero|the money', 'el cambio|the change', 'el inventario|the inventory', 'la plata|the cash', 'la gente|the people', 'la mercancía|the merchandise', 'los votos|the votes', 'los días|the days', 'los puntos|the points', 'las sillas|the chairs', 'las monedas|the coins', 'las cajas|the boxes']},
+ {i:'recordar',en:'remember {d}',ep:['remembered', 'remembered'],g:'stem',t:'d',s:'ue',o:['el nombre|the name', 'el número|the number', 'el camino|the way', 'la dirección|the address', 'la fecha|the date', 'la canción|the song', 'los nombres|the names', 'los detalles|the details', 'los números|the numbers', 'las palabras|the words', 'las reglas|the rules', 'las fechas|the dates']},
+ {i:'probar',en:'try {d}',ep:['tried', 'tried'],g:'stem',t:'d',s:'ue',o:['el pastel/la torta|the cake', 'el vino|the wine', 'el café|the coffee', 'la sopa|the soup', 'la salsa|the sauce', 'la comida|the food', 'los tacos|the tacos', 'los postres|the desserts', 'los tamales|the tamales', 'las galletas|the cookies', 'las empanadas|the empanadas', 'las arepas|the arepas']},
+ {i:'perder',en:'lose {d}',ep:['lost', 'lost'],g:'stem',t:'d',s:'ie',ni:1,o:['el celular/el teléfono/el móvil|the phone', 'el partido|the game', 'el pasaporte|the passport', 'la cartera/la billetera|the wallet', 'la llave|the key', 'la maleta|the suitcase', 'los boletos/los billetes/las entradas|the tickets', 'los lentes/los anteojos/las gafas|the glasses', 'los documentos|the documents', 'las llaves|the keys', 'las fotos|the photos', 'las maletas|the suitcases']},
+ {i:'repetir',en:'repeat {d}[ to {i}]',ep:['repeated', 'repeated'],g:'stem',t:'io',s:'i',o:['el número|the number', 'el nombre|the name', 'el chiste|the joke', 'la pregunta|the question', 'la dirección|the address', 'la palabra|the word', 'los números|the numbers', 'los nombres|the names', 'los ejercicios|the exercises', 'las palabras|the words', 'las preguntas|the questions', 'las instrucciones|the instructions']},
+ {i:'mentir',en:'lie',ep:['lied', 'lied'],g:'stem',t:'',s:'ie',ni:1,io1:'lie to {i}'},
+ {i:'despertar',en:'wake {d} up',ep:['woke', 'woken'],g:'stem',t:'dp',s:'ie'},
+ {i:'calentar',en:'heat {d} up[ for {i}]',ep:['heated', 'heated'],g:'stem',t:'io',s:'ie',o:['el café|the coffee', 'el arroz|the rice', 'el pan|the bread', 'la sopa|the soup', 'la leche|the milk', 'la comida|the food', 'los frijoles|the beans', 'los tamales|the tamales', 'los tacos|the tacos', 'las tortillas|the tortillas', 'las arepas|the arepas', 'las empanadas|the empanadas']},
+ {i:'encender',alt:[{i:'prender'}],en:'turn {d} on',ep:['turned', 'turned'],g:'stem',t:'d',s:'ie',o:['el carro/el coche/el auto|the car', 'el horno|the oven', 'el ventilador|the fan', 'la luz|the light', 'la tele/la televisión|the TV', 'la computadora/el ordenador|the computer', 'los ventiladores|the fans', 'los aparatos|the devices', 'los motores|the engines', 'las luces|the lights', 'las velas|the candles', 'las computadoras|the computers']},
+ {i:'colgar',en:'hang {d} up',ep:['hung', 'hung'],g:'stem',t:'d',s:'ue',o:['el abrigo|the coat', 'el cuadro|the picture', 'el teléfono|the phone', 'la ropa|the clothes', 'la chaqueta/la chamarra/la campera|the jacket', 'la toalla|the towel', 'los cuadros|the pictures', 'los abrigos|the coats', 'los vestidos|the dresses', 'las camisas|the shirts', 'las toallas|the towels', 'las luces|the lights']},
+ {i:'apagar',en:'turn {d} off',ep:['turned', 'turned'],g:'spell',t:'d',o:['el carro/el coche/el auto|the car', 'el horno|the oven', 'el ventilador|the fan', 'la luz|the light', 'la tele/la televisión|the TV', 'la computadora/el ordenador|the computer', 'los ventiladores|the fans', 'los aparatos|the devices', 'los motores|the engines', 'las luces|the lights', 'las teles|the TVs', 'las computadoras|the computers']},
+ {i:'tocar',en:'touch {d}',ep:['touched', 'touched'],g:'spell',t:'d',o:['el cuadro|the painting', 'el vidrio|the glass', 'el horno|the oven', 'la pared|the wall', 'la puerta|the door', 'la pantalla|the screen', 'los botones|the buttons', 'los cables|the cables', 'los platos|the plates', 'las flores|the flowers', 'las plantas|the plants', 'las fotos|the photos']},
+ {i:'practicar',en:'practice {d}',ep:['practiced', 'practiced'],g:'spell',t:'d',o:['el idioma|the language', 'el baile|the dance', 'el discurso|the speech', 'la canción|the song', 'la lección|the lesson', 'la pronunciación|the pronunciation', 'los verbos|the verbs', 'los pasos|the steps', 'los números|the numbers', 'las palabras|the words', 'las preguntas|the questions', 'las escalas|the scales']},
+ {i:'cruzar',alt:[{i:'atravesar',s:'ie'}],en:'cross {d}',ep:['crossed', 'crossed'],g:'spell',t:'d',o:['el puente|the bridge', 'el río|the river', 'el parque|the park', 'la calle|the street', 'la frontera|the border', 'la plaza|the square', 'los puentes|the bridges', 'los ríos|the rivers', 'los campos|the fields', 'las calles|the streets', 'las montañas|the mountains', 'las vías|the tracks']},
+ {i:'secar',en:'dry {d}',ep:['dried', 'dried'],g:'spell',t:'d',o:['el pelo|the hair', 'el piso|the floor', 'el plato|the plate', 'la ropa|the clothes', 'la mesa|the table', 'la toalla|the towel', 'los platos|the dishes', 'los vasos|the glasses', 'los zapatos|the shoes', 'las toallas|the towels', 'las sábanas|the sheets', 'las camisas|the shirts']},
+ {i:'recoger',en:'pick {d} up',ep:['picked', 'picked'],g:'spell',t:'d',o:['el paquete|the package', 'el pedido|the order', 'el periódico|the newspaper', 'la ropa|the clothes', 'la basura|the trash', 'la llave|the key', 'los juguetes|the toys', 'los platos|the dishes', 'los boletos/los billetes/las entradas|the tickets', 'las cosas|the things', 'las hojas|the leaves', 'las llaves|the keys']},
+ {i:'traducir',en:'translate {d}[ for {i}]',ep:['translated', 'translated'],g:'spell',t:'io',zc:1,ps:'traduj',o:['el texto|the text', 'el documento|the document', 'el correo/el email/el mail|the email', 'la carta|the letter', 'la canción|the song', 'la página|the page', 'los documentos|the documents', 'los mensajes|the messages', 'los poemas|the poems', 'las cartas|the letters', 'las instrucciones|the instructions', 'las palabras|the words']},
+ {i:'oír',alt:[{i:'escuchar'}],en:'hear {d}',ep:['heard', 'heard'],g:'irr',t:'d',ni:1,fu:'oir',pr:['oigo','oyes','oye','oímos','oís','oyen'],pt:['oí','oíste','oyó','oímos','oísteis','oyeron'],o:['el ruido|the noise', 'el mensaje|the message', 'el timbre|the doorbell', 'la música|the music', 'la canción|the song', 'la noticia|the news story', 'los gritos|the shouts', 'los pájaros|the birds', 'los truenos|the thunder', 'las campanas|the bells', 'las voces|the voices', 'las noticias|the news']},
+ {i:'caer',en:'fall',ep:['fell', 'fallen'],g:'irr',t:'',ni:1,pr:['caigo','caes','cae','caemos','caéis','caen'],pt:['caí','caíste','cayó','caímos','caísteis','cayeron']},
+ {i:'construir',en:'build {d}[ for {i}]',ep:['built', 'built'],g:'irr',t:'io',pr:['construyo','construyes','construye','construimos','construís','construyen'],pt:['construí','construiste','construyó','construimos','construisteis','construyeron'],o:['el puente|the bridge', 'el garaje|the garage', 'el muro|the wall', 'la casa|the house', 'la mesa|the table', 'la cerca|the fence', 'los muebles|the furniture', 'los estantes|the shelves', 'los juguetes|the toys', 'las casas|the houses', 'las sillas|the chairs', 'las escaleras|the stairs']}
+];
+const HAB={i:'haber',pr:['he','has','ha','hemos','habéis','han'],ps:'hub',fu:'habr',ss:'hay'};
+
+/* ---------- Spanish engine ---------- */
+const E={pr:{ar:['o','as','a','amos','áis','an'],er:['o','es','e','emos','éis','en'],ir:['o','es','e','imos','ís','en']},
+ pt:{ar:['é','aste','ó','amos','asteis','aron'],er:['í','iste','ió','imos','isteis','ieron']},
+ im:{ar:['aba','abas','aba','ábamos','abais','aban'],er:['ía','ías','ía','íamos','íais','ían']},
+ su:{ar:['e','es','e','emos','éis','en'],er:['a','as','a','amos','áis','an']}};
+const FUT=['é','ás','á','emos','éis','án'],COND=['ía','ías','ía','íamos','íais','ían'],STR=['e','iste','o','imos','isteis','ieron'];
+const cls=v=>v.i.slice(-2),bs=v=>v.i.slice(0,-2),ec=v=>cls(v)=='ar'?'ar':'er';
+const rep=(s,f,t)=>{const k=s.lastIndexOf(f);return k<0?s:s.slice(0,k)+t+s.slice(k+f.length)};
+function orth(v,s,e){const f=e[0],n=v.i;
+ if(/[eé]/.test(f)){if(n.endsWith('car'))return s.replace(/c$/,'qu')+e;if(n.endsWith('gar'))return s.replace(/g$/,'gu')+e;if(n.endsWith('zar'))return s.replace(/z$/,'c')+e}
+ if(/[aoáó]/.test(f)&&/g[ei]r$/.test(n))return s.replace(/g$/,'j')+e;
+ return s+e}
+function strong(v){const b=bs(v);return {ie:rep(b,'e','ie'),ue:rep(b,'o','ue'),i:rep(b,'e','i'),ju:rep(b,'u','ue')}[v.s]||b}
+function weak(v){const b=bs(v);if(cls(v)!='ir'||!v.s)return b;return v.s=='ue'?rep(b,'o','u'):rep(b,'e','i')}
+function pres(v){return v.pr||E.pr[cls(v)].map((e,i)=>{if(!i&&v.yo)return v.yo;if(!i&&v.zc)return bs(v).slice(0,-1)+'zco';return orth(v,v.s&&[0,1,2,5].includes(i)?strong(v):bs(v),e)})}
+function pret(v){if(v.pt)return v.pt;
+ if(v.ps)return STR.map((e,i)=>i==5&&/j$/.test(v.ps)?v.ps+'eron':i==2&&/c$/.test(v.ps)?v.ps.slice(0,-1)+'zo':v.ps+e);
+ return E.pt[ec(v)].map((e,i)=>orth(v,i==2||i==5?weak(v):bs(v),e))}
+const impf=v=>v.im||E.im[ec(v)].map(e=>bs(v)+e);
+const fut=(v,X)=>X.map(e=>(v.fu||v.i)+e);
+function subj(v){if(v.su)return v.su;
+ const y=v.ss||((v.yo||v.zc||v.pr)?pres(v)[0].replace(/o$/,''):null);
+ return E.su[ec(v)].map((e,i)=>orth(v,y!=null?y:v.s?([3,4].includes(i)?weak(v):strong(v)):bs(v),e))}
+function accLast(b){const k=b.search(/[aeiou][^aeiou]*$/);return b.slice(0,k)+ACC[b[k]]+b.slice(k+1)}
+function isubj(v,suf){const b=pret(v)[5].slice(0,-3);return ['','s','','mos','is','n'].map((x,i)=>(i==3?accLast(b):b)+suf+x)}
+const part=v=>v.pa||(cls(v)=='ar'?bs(v)+'ado':/[aeo]$/.test(bs(v))?bs(v)+'ído':bs(v)+'ido');
+const comp=(aux,v)=>aux.map(a=>a+' '+part(v));
+function imp(v){const s=subj(v),p=pres(v);return [null,v.tu||p[2],s[2],v.i=='ir'?'vamos':s[3],null,s[5]]}
+function conj(v,k,alt){switch(k){
+ case'pres':return pres(v);case'pret':return pret(v);case'impf':return impf(v);
+ case'fut':return fut(v,FUT);case'cond':return fut(v,COND);
+ case'perf':return comp(pres(HAB),v);case'plus':return comp(impf(HAB),v);
+ case'futp':return comp(fut(HAB,FUT),v);case'condp':return comp(fut(HAB,COND),v);
+ case'subj':return subj(v);case'isubj':return isubj(v,alt?'se':'ra');case'psubj':return comp(subj(HAB),v);
+ case'imp':return imp(v);case'neg':return subj(v).map((f,i)=>i&&i!=4?'no '+f:null)}}
+
+const VW='aeiouáéíóúü',STG='aeoáéóíú';
+function nuclei(w){const g=[];let prev=false;
+ for(let j=0;j<w.length;j++){const c=w[j];let isV=VW.includes(c);
+  if(c=='u'&&j>0&&(w[j-1]=='q'||(w[j-1]=='g'&&'eiéí'.includes(w[j+1]||''))))isV=false;
+  if(isV){if(prev&&!(STG.includes(w[j-1])&&STG.includes(c)))g[g.length-1].push(j);else g.push([j]);prev=true}else prev=false}
+ return g}
+function stressIdx(f){const g=nuclei(f);for(let k=0;k<g.length;k++)if(g[k].some(j=>'áéíóú'.includes(f[j])))return k;
+ return /[aeiouns]$/.test(f)?Math.max(0,g.length-2):g.length-1}
+function accentAt(w,grp){const j=grp.find(j=>'aeo'.includes(w[j]))??grp[grp.length-1];return w.slice(0,j)+ACC[w[j]]+w.slice(j+1)}
+function attach(f,pr,i){if(!pr.length)return f;const si=stressIdx(f);let b=f;
+ if(i==3&&(pr[0]=='se'||pr[0]=='nos'))b=b.replace(/s$/,'');
+ const w=stripH(b)+pr.join(''),g=nuclei(w),nat=Math.max(0,g.length-2);
+ return si==nat||g[si].some(j=>'áéíóú'.includes(w[j]))?w:accentAt(w,g[si])}
+function build(v,k,i,pr,alt){
+ if(k=='imp')return attach(conj(v,k)[i],pr,i);
+ if(k=='neg')return ['no',...pr,subj(v)[i]].join(' ');
+ return [...pr,conj(v,k,alt)[i]].join(' ')}
+
+/* ---------- English ---------- */
+function third(w){if(w=='have')return'has';if(w=='go')return'goes';if(w=='do')return'does';if(/(s|sh|ch|x|z|o)$/.test(w))return w+'es';if(/[^aeiou]y$/.test(w))return w.slice(0,-1)+'ies';return w+'s'}
+function vform(v,h,f,isI,is3){
+ if(h=='be')return {base:'be',pres:isI?'am':is3?'is':'are',past:isI||is3?'was':'were',were:'were',pp:'been'}[f];
+ return {base:h,pres:is3?third(h):h,past:v.ep[0],were:v.ep[0],pp:v.ep[1]}[f]}
+function phrase(q,f,tag){const v=q.v;let t=q.mode=='io'?v.io1:v.en;
+ t=t.replace(/\[([^\]]*)\]/g,(m,x)=>q.ie?x:'').replace('{d}',q.de||'').replace('{i}',q.ie||'').replace(/\{p\}/g,q.poss||'').replace(/\{o\}/g,q.obj||'').replace(/\s+/g,' ').trim();
+ const sp=t.indexOf(' '),h=sp<0?t:t.slice(0,sp),rest=sp<0?'':t.slice(sp);
+ return vform(v,h,f,q.i==0,q.is3)+(tag?` (${tag})`:'')+rest}
+function english(q){const S=q.se,P=(f,t)=>phrase(q,f,t),amb=phrase(q,'pres')==phrase(q,'past'),have=q.is3?'has':'have',i=q.i;
+ switch(q.k){
+ case'pres':return cap(`${S} ${P('pres',amb&&'present')}.`);case'pret':return cap(`${S} ${P('past',amb&&'past')}.`);
+ case'impf':return cap(`${S} used to ${P('base')}.`);case'fut':return cap(`${S} will ${P('base')}.`);
+ case'cond':return cap(`${S} would ${P('base')}.`);case'perf':return cap(`${S} ${have} ${P('pp')}.`);
+ case'plus':return cap(`${S} had ${P('pp')}.`);case'futp':return cap(`${S} will have ${P('pp')}.`);
+ case'condp':return cap(`${S} would have ${P('pp')}.`);
+ case'subj':return `It’s important that ${S} ${P('base')}.`;
+ case'isubj':return `If only ${S} ${P('were')}.`;
+ case'psubj':return `I’m glad that ${S} ${have} ${P('pp')}.`;
+ case'imp':return i==3?`Let’s ${P('base')}!`:`${cap(P('base'))}! (${IMPS[i]})`;
+ case'neg':return i==3?`Let’s not ${P('base')}!`:`Don’t ${P('base')}! (${IMPS[i]})`}}
+
+/* ---------- prompt data ---------- */
+const T=[
+ {k:'pres',es:'Presente',en:'Present',ex:'I work',g:'Indicative'},
+ {k:'pret',es:'Pretérito',en:'Preterite',ex:'I worked',g:'Indicative'},
+ {k:'impf',es:'Imperfecto',en:'Imperfect',ex:'I used to work',g:'Indicative'},
+ {k:'fut',es:'Futuro',en:'Future',ex:'I will work',g:'Indicative'},
+ {k:'cond',es:'Condicional',en:'Conditional',ex:'I would work',g:'Indicative'},
+ {k:'perf',es:'Pretérito perfecto',en:'Present perfect',ex:'I have worked',g:'Compound'},
+ {k:'plus',es:'Pluscuamperfecto',en:'Past perfect',ex:'I had worked',g:'Compound'},
+ {k:'futp',es:'Futuro perfecto',en:'Future perfect',ex:'I will have worked',g:'Compound'},
+ {k:'condp',es:'Condicional perfecto',en:'Conditional perfect',ex:'I would have worked',g:'Compound'},
+ {k:'subj',es:'Presente de subjuntivo',en:'Present subjunctive',ex:'It’s important that I work',g:'Subjunctive'},
+ {k:'isubj',es:'Imperfecto de subjuntivo',en:'Imperfect subjunctive',ex:'If only I worked',g:'Subjunctive'},
+ {k:'psubj',es:'Perfecto de subjuntivo',en:'Perfect subjunctive',ex:'I’m glad that I have worked',g:'Subjunctive'},
+ {k:'imp',es:'Imperativo afirmativo',en:'Commands',ex:'Work!',g:'Commands'},
+ {k:'neg',es:'Imperativo negativo',en:'Negative commands',ex:'Don’t work!',g:'Commands'}];
+const TK=Object.fromEntries(T.map(t=>[t.k,t]));
+const GROUPS=[['reg','Regular','trabajar, comer, vivir'],['stem','Stem-changing','e→ie, o→ue, e→i'],['spell','Spelling changes','-car, -gar, -zar, -zco, -ger'],['irr','Irregular','ser, ir, tener, hacer…']];
+const MODES=[['none','No pronouns','I bought the flowers'],['do','Direct object','I bought them'],['io','Indirect object','I wrote to her'],['both','Both together','I bought them for her'],['dem','This & that + noun','I bought this shirt → compré esta camisa'],['demp','This & that alone','I want that one → quiero esa']];
+const DEM={near:{el:['este'],la:['esta'],los:['estos'],las:['estas']},far:{el:['ese','aquel'],la:['esa','aquella'],los:['esos','aquellos'],las:['esas','aquellas']}};
+const ACCD={este:'éste',esta:'ésta',estos:'éstos',estas:'éstas',ese:'ése',esa:'ésa',esos:'ésos',esas:'ésas',aquel:'aquél',aquella:'aquélla',aquellos:'aquéllos',aquellas:'aquéllas'};
+const demOK=v=>(v.t=='d'||v.t=='io')&&(v.o||[]).some(o=>/\|the /.test(o));
+// subjects: [english, spanish]
+const SUBJ=[[['I','yo']],[['you (tú)','tú']],[['he','él'],['she','ella'],['you (usted)','usted']],[['we','nosotros']],null,[['they','ellos'],['you all','ustedes']]];
+const IMPS=['','tú','usted','nosotros','','ustedes'];
+const PL=['yo','tú','él / ella / usted','nosotros','','ellos / ustedes'];
+// direct object people: pronoun -> english
+const DOP={me:'me',te:'you (tú)',lo:'him',la:'her',nos:'us',los:'them (los niños)',las:'them (las chicas)'};
+const PEOPLE=[['Ana','a Ana'],['Pablo','a Pablo'],['Lucía','a Lucía'],['the kids','a los niños/a los chicos'],['my mom','a mi mamá/a mi madre'],['my dad','a mi papá/a mi padre'],['my sister','a mi hermana'],['the teacher','al profesor/a la profesora/al maestro/a la maestra'],['my friends','a mis amigos/a mis amigas'],['the neighbors','a los vecinos']];
+// indirect objects: pronoun -> [english, spanish doubling labels]
+const IOE={me:[['me',['a mí']]],te:[['you (tú)',['a ti']]],le:[['him',['a él']],['her',['a ella']],['you (usted)',['a usted']]],nos:[['us',['a nosotros','a nosotras']]],les:[['them',['a ellos','a ellas']],['you all',['a ustedes']]]};
+const BAN=[['me','nos'],['te'],[],['me','nos'],[],[]];
+const ART={el:'lo',la:'la',los:'los',las:'las'};
+const LEADS={subj:['es importante que'],isubj:['ojalá','ojalá que'],psubj:['me alegra que','me alegro de que']};
+
+/* ---------- state ---------- */
+const DEF={tenses:['pres','pret','impf','fut','perf','subj','imp','neg'],groups:['reg','stem','spell','irr'],modes:['none','do','io','both'],strict:true,usted:true,adapt:true,str:{},retry:[],count:0,refl:['routine','refl_do','meaning','emotion','recip','accid'],
+ stats:{streak:0,best:0,by:{}},miss:[]};
+let S,q=null,done=false,lastKey='';
+const save=()=>{try{localStorage.setItem('conj-v2',JSON.stringify(S))}catch(e){}};
+
+
+/* ---------- reflexives ---------- */
+const RV={levantar:{},duchar:{},bañar:{},vestir:{s:'i',g:'stem'},acostar:{s:'ue',g:'stem'},sentar:{s:'ie',g:'stem'},peinar:{},afeitar:{},alistar:{},
+ relajar:{},calmar:{},enojar:{},preocupar:{},aburrir:{},cansar:{},molestar:{},asustar:{},acostumbrar:{},cepillar:{},quitar:{},cortar:{},quedar:{},acabar:{},abrazar:{g:'spell'}};
+function base(n){return V.find(v=>v.i==n)||Object.assign({i:n,g:'reg'},RV[n]||{})}
+const RP=['me','te','se','nos','os','se'],IOR=['me','te','le','nos','os','les'];
+const POSS={'I':'my','you (tú)':'your','he':'his','she':'her','you (usted)':'your','we':'our','they':'their','you all':'your','tú':'your','usted':'your','nosotros':'our','ustedes':'your'};
+const OBJ={'I':'me','you (tú)':'you','he':'him','she':'her','you (usted)':'you','we':'us','they':'them','you all':'you','tú':'you','usted':'you','nosotros':'us','ustedes':'you'};
+const ACC_T=['pres','pret','impf','fut','cond','perf','plus','futp','condp'];
+const BODY=['las manos|{p} hands', 'la cara|{p} face', 'el pelo/el cabello|{p} hair', 'los pies|{p} feet'],CLOTH=['la casaca/la chaqueta/la chamarra|{p} jacket', 'el abrigo|{p} coat', 'los zapatos|{p} shoes', 'las botas|{p} boots', 'el sombrero|{p} hat', 'la gorra|{p} cap', 'la camisa|{p} shirt', 'los guantes|{p} gloves'];
+const KIDS=[['the kids','a los niños/a los chicos'],['the baby','al bebé'],['my sister','a mi hermana'],['my little brother','a mi hermanito']];
+const RX={
+ routine:[
+  {v:'levantar',en:'get up early',ep:['got','gotten'],c:'temprano'},
+  {v:'despertar',en:'wake up at seven',ep:['woke','woken'],c:'a las siete'},
+  {v:'duchar',en:'take a shower',ep:['took','taken'],alt:['bañar']},
+  {v:'vestir',en:'get dressed',ep:['got','gotten']},
+  {v:'acostar',en:'go to bed late',ep:['went','gone'],c:'tarde'},
+  {v:'sentar',en:'sit down',ep:['sat','sat']},
+  {v:'peinar',en:'comb {p} hair',ep:['combed','combed']},
+  {v:'afeitar',en:'shave',ep:['shaved','shaved']},
+  {v:'preparar',en:'get ready',ep:['got','gotten'],alt:['alistar']}],
+ refl_do:[
+  {v:'lavar',en:'wash {d}',ep:['washed','washed'],o:BODY,pro:1},
+  {v:'cepillar',en:'brush {d}',ep:['brushed','brushed'],o:['los dientes|{p} teeth','el pelo/el cabello|{p} hair'],pro:1},
+  {v:'secar',en:'dry {d}',ep:['dried','dried'],o:BODY,pro:1},
+  {v:'cortar',en:'cut {d}',ep:['cut','cut'],o:['el pelo/el cabello|{p} hair','las uñas|{p} nails'],pro:1},
+  {v:'poner',en:'put {d} on',ep:['put','put'],o:CLOTH,pro:1},
+  {v:'quitar',alt:['sacar'],en:'take {d} off',ep:['took','taken'],o:CLOTH,pro:1},
+  {v:'probar',en:'try {d} on',ep:['tried','tried'],o:CLOTH,pro:1}],
+ meaning:[
+  {v:'levantar',en:'get up',ep:['got','gotten'],m:['lift','get up'],plain:{en:'lift {d}',ep:['lifted','lifted'],o:['la caja|the box','las sillas|the chairs','el sofá|the sofa','los platos|the plates']}},
+  {v:'acostar',en:'go to bed',ep:['went','gone'],m:['put someone to bed','go to bed'],plain:{en:'put {d} to bed',ep:['put','put'],people:1}},
+  {v:'dormir',en:'fall asleep',ep:['fell','fallen'],m:['sleep','fall asleep'],plain:{en:'sleep well',ep:['slept','slept'],c:'bien',ni:1}},
+  {v:'ir',en:'leave',ep:['left','left'],m:['go','leave'],plain:{en:'go to the beach',ep:['went','gone'],c:'a la playa'}},
+  {v:'comer',en:'eat up {d}',ep:['ate','eaten'],m:['eat','eat up, eat the whole thing'],o:['el pastel/la torta/todo el pastel/toda la torta|the whole cake','la pizza/toda la pizza|the whole pizza','los tacos/todos los tacos|all the tacos','las galletas/todas las galletas|all the cookies'],plain:{en:'eat {d}',ep:['ate','eaten'],o:['el pastel/la torta/pastel/torta|some cake','la pizza/pizza|some pizza','los tacos/tacos|some tacos','las galletas/galletas|some cookies']}},
+  {v:'llevar',en:'take {d} with {o}',ep:['took','taken'],m:['take somewhere','take away with you'],o:['el libro|the book','la llave|the key','los documentos|the documents','las fotos|the photos'],plain:{en:'take {d} to the party',ep:['took','taken'],c:'a la fiesta',o:['el vino|the wine','la comida|the food','los platos|the plates','las sillas|the chairs']}},
+  {v:'quedar',en:'stay home',ep:['stayed','stayed'],c:'en casa',m:['be located, be left','stay']}],
+ emotion:[
+  {v:'enojar',en:'get angry',ep:['got','gotten'],na:1},
+  {v:'preocupar',en:'worry',ep:['worried','worried'],na:1},
+  {v:'aburrir',en:'get bored',ep:['got','gotten'],na:1},
+  {v:'cansar',en:'get tired',ep:['got','gotten'],na:1},
+  {v:'molestar',en:'get upset',ep:['got','gotten'],na:1},
+  {v:'asustar',en:'get scared',ep:['got','gotten'],na:1},
+  {v:'acostumbrar',en:'get used to the city',ep:['got','gotten'],c:'a la ciudad'},
+  {v:'relajar',en:'relax',ep:['relaxed','relaxed']},
+  {v:'calmar',en:'calm down',ep:['calmed','calmed']}],
+ recip:[
+  {v:'ayudar',en:'help each other',ep:['helped','helped']},
+  {v:'llamar',en:'call each other every day',ep:['called','called'],c:'todos los días'},
+  {v:'visitar',en:'visit each other',ep:['visited','visited']},
+  {v:'esperar',en:'wait for each other',ep:['waited','waited']},
+  {v:'ver',en:'see each other often',ep:['saw','seen'],c:['seguido','a menudo','con frecuencia'],ni:1},
+  {v:'escribir',en:'write to each other',ep:['wrote','written']},
+  {v:'hablar',en:'talk to each other',ep:['talked','talked']},
+  {v:'entender',en:'understand each other',ep:['understood','understood'],ni:1},
+  {v:'abrazar',en:'hug each other',ep:['hugged','hugged']}],
+ accid:[
+  {v:'caer',en:'drop {d}',ep:['dropped','dropped'],o:['las llaves|the keys',"el celular/el teléfono/el móvil|the phone",'los platos|the plates','la taza|the cup','el vaso|the glass','las bolsas|the bags']},
+  {v:'olvidar',en:'forget {d}',ep:['forgot','forgotten'],o:['el pasaporte|the passport','la tarea|the homework','los boletos/los billetes/las entradas|the tickets','las llaves|the keys','el nombre|the name','la contraseña|the password']},
+  {v:'romper',en:'break {d} by accident',ep:['broke','broken'],o:['el vaso|the glass','la taza|the cup','los lentes/los anteojos/las gafas|the glasses','las tazas|the cups',"el celular/el teléfono/el móvil|the phone",'la ventana|the window']},
+  {v:'perder',en:'lose {d}',ep:['lost','lost'],o:['las llaves|the keys',"el celular/el teléfono/el móvil|the phone",'la cartera/la billetera|the wallet','los documentos|the documents','el pasaporte|the passport','las fotos|the photos']},
+  {v:'quedar',en:'leave {d} at home',ep:['left','left'],c:'en casa',o:['las llaves|the keys',"el celular/el teléfono/el móvil|the phone",'la cartera/la billetera|the wallet','los lentes/los anteojos/las gafas|the glasses','el paraguas|the umbrella','la mochila|the backpack']},
+  {v:'acabar',en:'run out of {d}',ep:['ran','run'],o:['la leche|milk','el café|coffee','el dinero/la plata|money','el tiempo|time','las ideas|ideas','la batería|battery']}]};
+const RK=[['routine','Daily routine','I got up → me levanté'],['refl_do','Body & clothes','I washed my hands → me lavé las manos'],['meaning','Meaning changes','ir → irse, dormir → dormirse'],['emotion','Feelings','she got angry → se enojó'],['recip','Each other','we help each other → nos ayudamos'],['accid','Accidental se','I dropped it → se me cayó']];
+/* body parts & clothes: also accept the possessive (sus gorras) and, for plural subjects, the plural (las gorras) */
+function plur(np){const [a,...w]=np.split(' '),n=w.join(' ');if(/^(los|las)$/.test(a)||/^(pelo|cabello)$/.test(n))return null;return (a=='el'?'los':'las')+' '+(/[aeiouáéó]$/.test(n)?n+'s':n+'es')}
+function possAlts(alts,i){const out=[...alts],pl=i==3||i==5;
+ for(const np of alts){const forms=[np];if(pl){const p=plur(np);if(p)forms.push(p)}
+  for(const f of forms){const [a,...w]=f.split(' '),n=w.join(' '),many=/s$/.test(a),fem=a[1]=='a'||a=='las';
+   const d=i==0?'mi':i==1?'tu':i==3?'nuestr'+(fem?'a':'o'):'su';out.push(f);out.push(d+(many&&!(i==3&&false)?'s':'')+' '+n)}}
+ return [...new Set(out)]}
+function genR(kind,k,isImp){
+ const it=wpick(RX[kind],it=>'v:'+it.v);let sense=it,refl=true;
+ if(kind=='meaning'&&it.plain&&(FORCE?FORCE.plain:Math.random()<.5)){sense=Object.assign({},it.plain);refl=false}
+ if(kind=='accid'&&!ACC_T.includes(k))return null;
+ if(isImp&&(sense.ni||kind=='accid'))return null;
+ if(k=='imp'&&sense.na)return null;
+ const bv=base(it.v);if(!S.groups.includes(bv.g))return null;
+ let ps=kind=='recip'?[3,5]:isImp?[1,2,3,5]:[0,1,2,3,5];
+ ps=ps.filter(n=>S.usted||!isImp||n!=2);if(!ps.length)return null;
+ const i=wpick(ps,p=>'p:'+p);
+ const [se,sl]=isImp?['',IMPS[i]]:pick(SUBJ[i].filter(x=>S.usted||x[1]!='usted'));
+ const who=isImp?IMPS[i]:se;
+ const v=Object.assign({},bv,{en:sense.en,ep:sense.ep,io1:null,alt:null});
+ const x={v,sv:bv,k,i,ti:i,mode:'refl',kind,refl,item:it,se,sl,is3:!isImp&&(sl=='él'||sl=='ella'),pr:[],nouns:[],il:[],comps:[],poss:POSS[who],obj:OBJ[who],
+  name:refl?(kind=='accid'?'se '+IOR[i]+' + '+bv.i:(bv.i=='ir'?'irse':bv.i+'se')):bv.i};
+ if(sense.o){const [es,en]=pick(sense.o).split('|'),alts=es.split('/'),art=alts[0].split(' ')[0];
+  if(kind=='accid'){x.ti=/s$/.test(art)?5:2;x.nouns=alts;x.de=en}
+  else if(sense.pro&&Math.random()<.5){x.dp=ART[art];x.de=`${/s$/.test(art)?'them':'it'} (${alts[0]})`}
+  else{x.nouns=kind=='refl_do'?possAlts(alts,i):alts;x.de=en}}
+ if(sense.people){const pp=pick(KIDS);x.de=pp[0];x.nouns=pp[1].split('/')}
+ x.comps=sense.c?[].concat(sense.c):[];
+ if(kind=='accid'){x.pr=['se',IOR[i]];x.il=i==0?['a mí']:i==1?['a ti']:i==3?['a nosotros','a nosotras']:i==2?['a '+sl]:sl=='ellos'?['a ellos','a ellas']:['a ustedes']}
+ else if(refl){x.pr=[RP[i]];if(x.dp)x.pr.push(x.dp)}
+ else if(x.dp)x.pr=[x.dp];
+ const key=kind+bv.i+k+i+refl;if(key==lastKey)return null;lastKey=key;
+ x.ans=build(bv,k,x.ti,x.pr);
+ x.bases=[];for(const b of [bv,...(it.alt||[]).map(base)]){x.bases.push(build(b,k,x.ti,x.pr));if(k=='isubj')x.bases.push(build(b,k,x.ti,x.pr,1))}
+ if(k=='imp'&&i==3)x.bases.push('vamos a '+attach(bv.i,x.pr,0));
+ x.leads=LEADS[k]||[];
+ x.subjOK=kind=='accid'?[]:i==0?['yo']:i==1?['tú']:i==3?['nosotros','nosotras']:sl=='ellos'?['ellos','ellas']:[sl];
+ const core=[x.ans,x.nouns[0],x.comps[0]].filter(Boolean).join(' ');
+ x.full=isImp?'¡'+cap(core)+'!':cap([x.leads[0],core].filter(Boolean).join(' '))+'.';
+ x.en=english(x);
+ return x}
+
+/* ---------- adaptive practice ---------- */
+const sc=key=>{const e=S.str&&S.str[key];return e?e[0]:.3};
+let FORCE=null;
+function wpick(arr,keyFn){if(FORCE&&arr.length){const f=FORCE[keyFn(arr[0])[0]];if(f){const m=arr.filter(a=>keyFn(a)==f);if(m.length)return pick(m)}}
+ if(!S.adapt||arr.length<2)return pick(arr);const w=arr.map(a=>1+3*sc(keyFn(a))**1.5);let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let j=0;j<arr.length;j++){r-=w[j];if(r<=0)return arr[j]}return arr[arr.length-1]}
+const qkeys=q=>['t:'+q.k,'v:'+(q.sv||q.v).i,'p:'+q.i,q.mode=='refl'?'r:'+q.kind:'m:'+q.mode];
+function learn(q,ok){S.str=S.str||{};for(const key of qkeys(q)){const a=key[0]=='t'?.25:.15,e=S.str[key]||[.3,0];S.str[key]=[+(e[0]*(1-a)+(ok?0:a)).toFixed(3),e[1]+1]}
+ S.count=(S.count||0)+1;
+ if(!ok&&S.adapt&&!q.again&&(S.retry||[]).length<5){S.retry=(S.retry||[]).filter(r=>r.id!=qid(q));S.retry.push({id:qid(q),due:S.count+3+Math.floor(Math.random()*4),tries:0})}
+ else if(ok)S.retry=(S.retry||[]).filter(r=>r.id!=qid(q))}
+const qid=q=>[q.k,q.i,(q.sv||q.v).i,q.mode,q.kind||'',q.refl===false?'p':''].join('|');
+function genRetry(){if(!S.adapt||!S.retry||!S.retry.length)return null;
+ if((S.count||0)-(S.lastRetry||-9)<4)return null;
+ const r=S.retry.find(r=>r.due<=(S.count||0));if(!r)return null;
+ const [k,i,vi,mode,kind,pl]=r.id.split('|');FORCE={t:'t:'+k,p:'p:'+i,v:'v:'+vi,m:mode!='refl'?'m:'+mode:null,r:mode=='refl'?'r:'+kind:null,plain:pl=='p'};
+ let got=null;for(let n=0;n<60&&!got;n++){const q=gen0();if(q&&qid(q)==r.id)got=q}FORCE=null;
+ for(const q of got?[got]:[]){if(q&&qid(q)==r.id){S.retry=S.retry.filter(x=>x!==r);S.lastRetry=S.count||0;q.again=1;return q}}
+ r.tries++;r.due+=3;if(r.tries>2)S.retry=S.retry.filter(x=>x!==r);return null}
+function gen(){return genRetry()||gen0()}
+function gen0(){
+ for(let n=0;n<300;n++){
+  const k=wpick(S.tenses,k=>'t:'+k),isImp=k=='imp'||k=='neg';
+  if(FORCE&&FORCE.r){const r=genR(FORCE.r.slice(2),k,isImp);if(r)return r;continue}
+  if(FORCE&&FORCE.m){}else
+  {const wr=S.refl.reduce((a,r)=>a+(S.adapt?1+3*sc('r:'+r)**1.5:1),0),wm=S.modes.reduce((a,m)=>a+(S.adapt?1+3*sc('m:'+m)**1.5:1),0);
+   if(S.refl.length&&Math.random()<wr/(wr+wm)){const r=genR(wpick(S.refl,r=>'r:'+r),k,isImp);if(r)return r;continue}}
+  const pool=V.filter(v=>S.groups.includes(v.g)&&!(isImp&&v.ni));if(!pool.length)continue;
+  const v=wpick(pool,v=>'v:'+v.i);
+  const can=S.modes.filter(m=>m=='none'||(m=='do'&&v.t)||(m=='io'&&v.io1)||(m=='both'&&v.t=='io')||((m=='dem'||m=='demp')&&demOK(v)));if(!can.length)continue;
+  const mode=wpick(can,m=>'m:'+m);
+  const i=wpick((isImp?[1,2,3,5]:[0,1,2,3,5]).filter(n=>S.usted||!isImp||n!=2),p=>'p:'+p);
+  const [se,sl]=isImp?['',IMPS[i]]:pick(SUBJ[i].filter(x=>S.usted||x[1]!='usted'));
+  const you=isImp||i==1||/^you/.test(se);
+  const ok=p=>!BAN[i].includes(p)&&!(you&&p=='te');
+  const x={v,k,i,mode,se,sl,is3:!isImp&&(sl=='él'||sl=='ella'),pr:[],nouns:[],il:[]};
+  if(mode=='dem'||mode=='demp'){const near=Math.random()<.5,D=DEM[near?'near':'far'];
+   if(mode=='demp'&&Math.random()<.3){x.de=near?'this':'that';x.nouns=near?['esto']:['eso','aquello'];x.dem={near,neut:1}}
+   else{const [es,en]=pick(v.o.filter(o=>/\|the /.test(o))).split('|'),alts=es.split('/'),art=alts[0].split(' ')[0],pl=/s$/.test(art),enN=en.replace(/^the /,'');
+    if(mode=='dem'){x.de=(near?(pl?'these':'this'):(pl?'those':'that'))+' '+enN;x.nouns=alts.flatMap(a=>{const [ar,...w]=a.split(' ');return D[ar].map(d=>d+' '+w.join(' '))})}
+    else{x.de=(near?(pl?'these':'this one'):(pl?'those':'that one'))+` (${alts[0]})`;x.nouns=[...D[art],...D[art].map(d=>ACCD[d])]}
+    x.dem={near,neut:0,pl}}}
+  else if(mode=='none'&&v.t=='dp'){const p=pick(PEOPLE);x.de=p[0];x.nouns=p[1].split('/')}
+  else if(mode=='none'&&v.t){const [es,en]=pick(v.o).split('|');x.de=en;x.nouns=es.split('/')}
+  if(mode=='do'||mode=='both'){
+   if(v.t=='dp'){x.dp=pick(Object.keys(DOP).filter(ok));x.de=DOP[x.dp]}
+   else{const es=pick(v.o).split('|')[0].split('/')[0];x.dp=ART[es.split(' ')[0]];x.de=`${/s$/.test(x.dp)?'them':'it'} (${es})`}}
+  if(mode=='io'||mode=='both'){x.ip=pick(Object.keys(IOE).filter(ok));const o=pick(IOE[x.ip].filter(o=>!o[1].includes('a '+sl)&&!(you&&/^you/.test(o[0]))&&(S.usted||o[0]!='you (usted)')));if(!o)continue;x.ie=o[0];x.il=o[1]}
+  x.comps=v.c?[].concat(v.c):[];
+  if(x.ip)x.pr.push((x.ip=='le'||x.ip=='les')&&['lo','la','los','las'].includes(x.dp)?'se':x.ip);
+  if(x.dp)x.pr.push(x.dp);
+  const key=v.i+k+i+mode;if(key==lastKey)continue;lastKey=key;
+  x.ans=build(v,k,i,x.pr);
+  x.bases=[x.ans];if(k=='isubj')x.bases.push(build(v,k,i,x.pr,1));
+  for(const a0 of v.alt||[]){if(a0.noio&&x.ip)continue;const a=altV(a0);x.bases.push(build(a,k,i,x.pr));if(k=='isubj')x.bases.push(build(a,k,i,x.pr,1))}
+  if(k=='imp'&&i==3){x.bases.push('vamos a '+attach(v.i,x.pr,0));if(x.pr.length)x.bases.push(x.pr.join(' ')+' vamos a '+v.i)}
+  x.leads=LEADS[k]||[];
+  x.subjOK=i==0?['yo']:i==1?['tú']:i==3?['nosotros','nosotras']:sl=='ellos'?['ellos','ellas']:[sl];
+  const core=[x.ans,x.nouns[0],x.comps[0]].filter(Boolean).join(' ');
+  x.full=isImp?'¡'+cap(core)+'!':cap([x.leads[0],core].filter(Boolean).join(' '))+'.';
+  x.en=english(x);
+  return x}
+ return null}
+
+/* ---------- render ---------- */
+const fmt=s=>esc(s).replace(/\(([^)]+)\)/g,'<span class="h">($1)</span>');
+function show(){
+ q=gen();done=false;
+ const a=$('ans');a.value='';a.className='';$('go').textContent='Check';$('fb').innerHTML='';$('fb').className='fb';$('acts').hidden=false;
+ $('tblTitle').textContent='Conjugation table';
+ $('tbl').innerHTML='<div class="empty"><b>¿?</b>The verb, the tense and its full table appear here once you answer.</div>';
+ if(!q){$('en').textContent='Nothing to practise';$('askLine').textContent='Switch on at least one tense, verb type and pronoun option that fit together.';return}
+ $('en').innerHTML=fmt(q.en);
+ $('lblQ').textContent=q.again?'Once more, you missed this one':'Say it in Spanish';
+ $('askLine').textContent=(q.mode=='refl'?q.dp:q.pr.length)?'Write the whole sentence, using object pronouns. Brackets tell you which Spanish noun or “you” is meant.':'Write the whole sentence in Spanish.';
+ a.focus({preventScroll:true})}
+
+function accepts(n,x,f){
+ const L=a=>f(a.toLowerCase()),nouns=x.nouns.length?x.nouns:[''],comps=x.comps.length?x.comps:[''],cores=[];
+ for(const b of x.bases)for(const o of nouns)for(const c of comps)cores.push(L([b,o,c].filter(Boolean).join(' ')));
+ let s=f(n);
+ for(const l of x.leads.map(L).sort((a,b)=>b.length-a.length))if(s.startsWith(l+' ')){s=s.slice(l.length+1);break}
+ for(const w of x.subjOK.map(L))if(s.startsWith(w+' ')){s=s.slice(w.length+1);break}
+ const c=[s];for(const l of x.il.map(L)){if(s.startsWith(l+' '))c.push(s.slice(l.length+1));if(s.endsWith(' '+l))c.push(s.slice(0,-l.length-1))}
+ return c.some(y=>cores.includes(y))}
+/* closest accepted answer to what the user typed */
+function lev(a,b){if(a==b)return 0;let p=Array.from({length:b.length+1},(_,j)=>j);
+ for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]==b[j-1]?0:1));p=c}return p[b.length]}
+function closest(x,raw){
+ const t=loose(norm(raw)),isImp=x.k=='imp'||x.k=='neg',nouns=x.nouns.length?x.nouns:[''],comps=x.comps.length?x.comps:[''];
+ let best=null,bd=1e9;
+ for(const l of ['',...x.leads])for(const w of ['',...x.subjOK])for(const b of x.bases)for(const o of nouns)for(const c of comps)for(const ilv of [['',''],...x.il.map(v=>[v,'']),...x.il.map(v=>['',v])]){
+  const core=[b,o,c].filter(Boolean).join(' '),str=[l,ilv[0],w,core,ilv[1]].filter(Boolean).join(' ');
+  const d=lev(loose(norm(str)),t);if(d<bd){bd=d;best=str}}
+ if(!best)return x.full;
+ return isImp?'¡'+cap(best)+'!':cap(best)+'.'}
+const norm=s=>s.toLowerCase().replace(/'([aeiou])/g,(m,a)=>ACC[a]).replace(/n~|~n/g,'ñ').replace(/u:|:u/g,'ü')
+ .replace(/[¡!¿?.,;:]/g,' ').replace(/\s+/g,' ').trim();
+const loose=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'');
+
+const x0=k=>!!LEADS[k];
+function rules(){const r=[],k=q.k,p=q.pr;
+ if(q.dem){const d=q.dem;
+  if(d.neut)r.push(`For an idea or something not named, Spanish uses the neuter forms: esto (this), eso (that), aquello (that, farther away). They never change for gender or number.`);
+  else r.push(`Demonstratives agree with the noun: este, esta, estos, estas (this, these) · ese, esa, esos, esas (that, those).${d.near?'':' Aquel, aquella, aquellos, aquellas, for things farther away, are also correct.'}`);
+  if(q.mode=='demp'&&!d.neut)r.push('Without a noun, the same words stand alone. The old written accent (ésta, ése) is no longer required but is still accepted.')}
+ if(q.mode=='refl'){const it=q.item;
+  if(q.kind=='accid')r.push(`Accidental se: se + ${IOR[q.i]} + verb, where ${IOR[q.i]} shows who it happened to. The verb agrees with the thing (${q.nouns[0]}), so it's ${q.ti==5?'plural':'singular'}. Se always comes first.`);
+  else if(q.kind=='recip')r.push('Nos and se can mean “each other”. The verb is plural.');
+  else if(q.kind=='meaning')r.push(q.refl?`${q.name} means “${it.m[1]}”. Without se, ${q.sv.i} means “${it.m[0]}”.`:`${q.sv.i} means “${it.m[0]}”. With se, ${q.sv.i=='ir'?'irse':q.sv.i+'se'} means “${it.m[1]}”.`);
+  else if(q.kind=='refl_do'){r.push(`With body parts and clothes, Spanish prefers el, la, los, las instead of my, your, his, because the reflexive already shows whose they are.${q.nouns.length?` The possessive (${possAlts([q.nouns[0]],q.i).filter(x=>!/^(el|la|los|las) /.test(x))[0]||''}) is also common in Latin America and is accepted${q.i==3||q.i==5?', and with a plural subject so is the plural (each person\'s own)':''}.`:''}`);if(p.length>1)r.push('The reflexive pronoun comes before the direct object pronoun.')}
+  else r.push('The reflexive pronoun matches the subject: me, te, se, nos, se.')}
+ if(p[0]=='se'&&q.ip)r.push(`${q.ip} becomes se before lo, la, los or las.`);
+ if(p.length>1&&q.mode!='refl')r.push('The indirect pronoun comes before the direct pronoun.');
+ if(k=='imp'&&p.length){r.push('Affirmative commands: pronouns attach to the end of the verb, with a written accent to keep the stress where it was.');
+  if(q.i==3&&(p[0]=='se'||p[0]=='nos'))r.push(`Nosotros commands drop their final -s before ${p[0]}.`)}
+ else if(k=='neg'&&p.length)r.push('Negative commands: pronouns go between no and the verb.');
+ else if(['perf','plus','futp','condp','psubj'].includes(k)&&p.length)r.push('Compound tenses: pronouns go before the form of haber.');
+ else if(p.length)r.push('Pronouns go before the conjugated verb.');
+ if(q.il.length)r.push(`Adding ${q.il.join(' / ')} for clarity is also correct.`);
+ if(x0(k))r.push(`${cap(LEADS[k][0])}… is followed by the subjunctive. The opening is optional here.`);
+ if(k=='imp'&&q.i==3)r.push(`“Vamos a ${attach(q.v.i,q.pr,0)}” is also accepted.`);
+ if(q.mode=='refl'&&q.item.alt)r.push(`${q.item.alt.map(a=>cap(build(base(a),k,q.ti,q.pr))).join(', ')} is also accepted.`);
+ {const al=(q.mode!='refl'&&q.v.alt||[]).filter(a=>!(a.noio&&q.ip)).map(altV);if(al.length)r.push(`${al.map(a=>cap(build(a,k,q.i,q.pr))).join(', ')} (${al.map(a=>a.i).join(', ')}) ${al.length>1?'are':'is'} also accepted.`)}
+ if(k=='isubj')r.push(`The -se form (${build(q.v,k,q.i,q.pr,1)}) is also accepted.`);
+ return r}
+
+function table(){const t=TK[q.k];
+ if(q.mode=='refl'){const ps=q.kind=='recip'?[3,5]:q.k=='imp'||q.k=='neg'?[1,2,3,5]:[0,1,2,3,5],AL=['a mí','a ti','a él / ella / usted','a nosotros','','a ellos / ustedes'];
+  const rows=ps.map(pp=>[pp,build(q.sv,q.k,q.kind=='accid'?q.ti:pp,q.kind=='accid'?['se',IOR[pp]]:q.refl?[RP[pp]]:[])]);
+  $('tblTitle').textContent=`${q.name} · ${t.es}`;
+  $('tbl').innerHTML='<table>'+rows.map(([pp,f])=>`<tr class="${pp==q.i?'hi':''}"><td>${esc(q.kind=='accid'?AL[pp]:t.g=='Commands'?IMPS[pp]:PL[pp])}</td><td>${esc(f)}</td></tr>`).join('')+'</table>';return}
+ const f=conj(q.v,q.k);
+ $('tblTitle').textContent=`${q.v.i} · ${t.es}`;
+ $('tbl').innerHTML='<table>'+f.map((x,i)=>x==null||i==4?'':`<tr class="${i==q.i?'hi':''}"><td>${esc(t.g=='Commands'?IMPS[i]:PL[i])}</td><td>${esc(x)}</td></tr>`).join('')+'</table>'}
+
+function check(giveUp){
+ if(!q)return;
+ if(done){show();return}
+ const raw=$('ans').value;if(!giveUp&&!raw.trim())return;
+ const n=norm(raw),exact=accepts(n,q,a=>a),near=!exact&&accepts(n,q,loose),shown=giveUp||!raw.trim()?q.full:closest(q,raw);
+ const ok=exact||(near&&!S.strict);
+ const st=S.stats,b=st.by[q.k]||(st.by[q.k]=[0,0]);b[1]++;
+ learn(q,ok);
+ if(ok){b[0]++;st.streak++;st.best=Math.max(st.best,st.streak)}else{st.streak=0;
+  S.miss.unshift({p:q.en,a:shown,y:giveUp?'':raw.trim()});S.miss=S.miss.slice(0,12)}
+ done=true;save();
+ $('ans').className=ok?'good':'bad';
+ const t=TK[q.k];
+ const v=exact?['ok','¡Correcto!']:near?['near',S.strict?'Almost: check the accents.':'Correct, but watch the accents.']:giveUp?['no','Here it is:']:['no','Not quite.'];
+ $('fb').innerHTML=`<div class="verdict ${v[0]}">${v[1]}</div>${exact?'':`<div class="right">${esc(shown)}</div>`}${!exact&&!giveUp?`<div class="mine">You wrote: <s>${esc(raw.trim())}</s></div>`:''}<div class="what"><b>${esc(q.name||q.v.i)}</b> · ${esc(t.es)} (${esc(t.en)})</div><ul class="rules">${rules().map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+ $('go').textContent='Next →';$('fb').className='fb '+v[0];$('acts').hidden=true;
+ table();stats();$('go').focus({preventScroll:true})}
+
+function stats(){const st=S.stats,all=Object.values(st.by).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]],[0,0]);
+ $('sStreak').textContent=st.streak;$('sBest').textContent=st.best;$('sAcc').textContent=all[1]?Math.round(100*all[0]/all[1])+'%':'–';
+ const rows=T.filter(t=>st.by[t.k]);
+ $('bars').innerHTML=rows.length?rows.map(t=>{const[o,n]=st.by[t.k],p=Math.round(100*o/n);return `<div class="bar"><span>${esc(t.en)}</span><div class="track"><div class="fill" style="width:${p}%;background:${p<60?'var(--red)':p<85?'var(--sun)':'var(--blue)'}"></div></div><span class="n">${p}% · ${n}</span></div>`}).join(''):'<p class="none">Answer a few questions to see your accuracy here.</p>';
+ {const lab=key=>{const [t,v]=[key[0],key.slice(2)];return t=='t'?['Tense',TK[v]?.en]:t=='v'?['Verb',v.endsWith('r')?v:v]:t=='p'?['Person',PL[v]]:t=='m'?['Objects',MODES.find(m=>m[0]==v)?.[1]]:['Reflexive',RK.find(r=>r[0]==v)?.[1]]};
+  const w=Object.entries(S.str||{}).filter(([k,e])=>e[1]>=2&&e[0]>=.3&&lab(k)[1]).sort((a,b)=>b[1][0]-a[1][0]).slice(0,10);
+  $('weak').innerHTML=w.length?w.map(([k,e])=>{const [t,l]=lab(k),p=Math.round(100*e[0]);return `<div class="bar"><span><small class="wk">${t}</small> ${esc(l)}</span><div class="track"><div class="fill" style="width:${p}%;background:${p>=60?'var(--red)':'var(--sun)'}"></div></div><span class="n">${p}%</span></div>`}).join(''):'<p class="none">Nothing stands out yet. Keep going and your weak spots will show up here.</p>'}
+ $('miss').innerHTML=S.miss.length?S.miss.map(m=>`<li><b>${esc(m.a)}</b><span>${esc(m.p)}</span>${m.y?` · you wrote <s>${esc(m.y)}</s>`:''}</li>`).join(''):'<li class="none">No misses yet.</li>'}
+
+const chip=(key,val,label,sm,on)=>`<button type="button" class="chip" data-k="${key}" data-v="${val}" aria-pressed="${on}">${esc(label)}${sm?`<small>${esc(sm)}</small>`:''}</button>`;
+function head(key,vals,label){const on=vals.filter(v=>S[key].includes(v)).length,st=on==vals.length?'true':on?'mixed':'false';
+ return `<h3><button type="button" class="all" data-all="${key}" data-vals="${vals.join(',')}" aria-pressed="${st}" title="Switch all ${esc(label)} on or off">${esc(label)}</button></h3>`}
+function settings(){
+ const tg=[...new Set(T.map(t=>t.g))];
+ $('settings').innerHTML=tg.map(g=>{const ts=T.filter(t=>t.g==g);return `<div class="grp">${head('tenses',ts.map(t=>t.k),g)}<div class="chips">${ts.map(t=>chip('tenses',t.k,t.en,t.ex,S.tenses.includes(t.k))).join('')}</div></div>`}).join('')+
+ `<div class="grp">${head('groups',GROUPS.map(g=>g[0]),'Verb types')}<div class="chips">${GROUPS.map(g=>chip('groups',g[0],g[1],g[2],S.groups.includes(g[0]))).join('')}</div></div>`+
+ `<div class="grp">${head('modes',MODES.map(m=>m[0]),'Objects & pronouns')}<div class="chips">${MODES.map(m=>chip('modes',m[0],m[1],m[2],S.modes.includes(m[0]))).join('')}</div></div>`+
+ `<div class="grp">${head('refl',RK.map(r=>r[0]),'Reflexive')}<div class="chips">${RK.map(r=>chip('refl',r[0],r[1],r[2],S.refl.includes(r[0]))).join('')}</div></div>`+
+ `<div class="grp"><h3>Options</h3><div class="chips">${chip('adapt',1,'Focus on weak spots','forms you struggle with come up more often',S.adapt)}${chip('usted',1,'Include usted','formal “you” and its commands',S.usted)}${chip('strict',1,'Strict accents','missing accents count as wrong',S.strict)}</div></div>`}
+const ALLG=GROUPS.map(g=>g[0]);
+const ALLR=RK.map(r=>r[0]);
+const PRE=[['Everything',{tenses:T.map(t=>t.k),groups:ALLG,modes:MODES.map(m=>m[0]),refl:ALLR}],
+ ['Core tenses',{tenses:['pres','pret','impf','fut'],groups:ALLG,modes:['none'],refl:[]}],
+ ['Pronoun workout',{tenses:['pres','pret','perf','imp','neg'],groups:ALLG,modes:['do','io','both'],refl:[]}],
+ ['Subjunctive',{tenses:['subj','isubj','psubj'],groups:ALLG,modes:['none','do','both'],refl:[]}],
+ ['Commands only',{tenses:['imp','neg'],groups:ALLG,modes:['none','do','io','both'],refl:[]}],
+ ['Reflexive',{tenses:['pres','pret','perf','fut','imp','neg'],groups:ALLG,modes:[],refl:ALLR}]];
+
+function start(d){
+ let saved=null;try{saved=JSON.parse(localStorage.getItem('conj-v2'))}catch(e){}
+ S=Object.assign(structuredClone(DEF),saved||{},d&&d.S||{});
+ S.tenses=S.tenses.filter(k=>TK[k]);S.refl=(S.refl||[]).filter(k=>RX[k]);if(!S.tenses.length)S.tenses=[...DEF.tenses];
+ $('presets').innerHTML=PRE.map((p,j)=>`<button type="button" data-p="${j}">${esc(p[0])}</button>`).join('');
+ settings();stats();show();
+ window.claude?.hot?.snapshot?.(()=>({S}));
+}
+
+$('presets').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;Object.assign(S,structuredClone(PRE[b.dataset.p][1]));save();settings();show()});
+$('settings').addEventListener('click',e=>{
+ const g=e.target.closest('.all');
+ if(g){const k=g.dataset.all,vals=g.dataset.vals.split(','),a=S[k];
+  if(vals.every(v=>a.includes(v))){const left=a.filter(v=>!vals.includes(v)),other=k=='modes'?S.refl.length:k=='refl'?S.modes.length:0;
+   if(left.length||other){S[k]=left}else{g.classList.remove('nope');void g.offsetWidth;g.classList.add('nope');return}}
+  else S[k]=[...new Set([...a,...vals])];
+  save();settings();if(!done&&!$('ans').value)show();return}
+ const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k,v=b.dataset.v;
+ if(k=='strict'||k=='usted'||k=='adapt'){S[k]=!S[k]}else{const a=S[k];if(a.includes(v)){const other=k=='modes'?S.refl.length:k=='refl'?S.modes.length:0;if(a.length>1||other>0)a.splice(a.indexOf(v),1)}else a.push(v)}
+ save();settings();if(!done&&!$('ans').value)show()});
+$('form').addEventListener('submit',e=>{e.preventDefault();check(false)});
+$('reveal').addEventListener('click',()=>{if(!done)check(true)});
+$('next').addEventListener('click',()=>show());
+$('keys').innerHTML=['á','é','í','ó','ú','ñ','ü'].map(c=>`<button type="button" data-c="${c}" aria-label="Insert ${c}">${c}</button>`).join('');
+$('keys').addEventListener('pointerdown',e=>{if(e.target.dataset.c)e.preventDefault()});
+$('keys').addEventListener('click',e=>{const c=e.target.dataset.c;if(!c||done)return;const a=$('ans'),s=a.selectionStart??a.value.length,en=a.selectionEnd??s;a.value=a.value.slice(0,s)+c+a.value.slice(en);a.focus();a.setSelectionRange(s+1,s+1)});
+$('reset').addEventListener('click',()=>{S.stats={streak:0,best:0,by:{}};S.miss=[];S.str={};S.retry=[];save();stats()});
+
+
+/* poster wall: fills the full page height */
+{const WORDS=['Hablamos','¡Comí!','VIVIRÁS','Dijo','TENDRÉ','los verbos','¡SER!','Estaré','PONGO','Haremos','¡Ojalá!','FUIMOS','Supe','QUERRÍA','¡Dímelo!','Traje','HICE','Vengo','¡Salgan!','Íbamos','PUSE','Pidió','DUERMO','Conocí','¡Hazlo!','Oyeron','CAYÓ','Seremos'];
+ const F=['anton','lob','slab','lob'],wall=$('wall');let lastH=0,lastW=0;
+ function rnd(n){const x=Math.sin(n*12.9898+78.233)*43758.5453;return x-Math.floor(x)}
+ function build(){const W=document.documentElement.clientWidth,H=document.body.scrollHeight;
+  if(Math.abs(H-lastH)<120&&W==lastW)return;lastH=H;lastW=W;
+  const colW=W<600?150:200,rowH=W<600?200:250,cols=Math.ceil(W/colW)+1,rows=Math.ceil(H/rowH)+1;let h='',k=0;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++,k++){
+   const w=Math.round((W<600?110:150)+rnd(k)*60),x=c*colW-40+rnd(k+.3)*50+(r%2)*colW/2,y=r*rowH-40+rnd(k+.7)*50,rot=(rnd(k+.9)*16-8).toFixed(1);
+   h+=`<div class="pst ${F[k%F.length]}" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px;--r:${rot}deg;--w:${w}px"><span>${esc(WORDS[Math.floor(rnd(k*3.1+.5)*WORDS.length)])}</span></div>`}
+  wall.innerHTML=h}
+ const ro=new ResizeObserver(()=>requestAnimationFrame(build));ro.observe(document.body);build()}
+const h=window.claude?.hot;h?.ready?h.ready(start):start(h?.data??{});
+}
+</script>
+</body>
+</html>
